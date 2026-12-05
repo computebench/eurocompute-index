@@ -1,15 +1,26 @@
 # EuroCompute Index — European GPU Cloud & AI Infrastructure Open Dataset
 
+[![mcptry](https://mcptry.com/badge/com.eurocomputeindex/eurocompute-index)](https://mcptry.com/servers/com.eurocomputeindex/eurocompute-index)
+
 Open, structured dataset of **31 European GPU cloud and AI infrastructure providers** ranked across **9 weighted criteria** (active GPU capacity, NVIDIA generations, EU sovereignty, European footprint, hourly EUR pricing, SLA, compliance certifications, energy/PUE, and expansion pipeline).
 
 - **Live interactive benchmark & custom weight sliders**: [https://eurocomputeindex.com/](https://eurocomputeindex.com/)
-- **Live GPU Pricing Matrix & Cluster TCO Calculator**: [https://eurocomputeindex.com/pricing/](https://eurocomputeindex.com/pricing/)
-- **Public JSON API (zero auth, CORS `*`)**: [https://eurocomputeindex.com/api/](https://eurocomputeindex.com/api/)
+- **Live GPU Pricing Matrix, Availability Radar & Cluster TCO Calculator**: [https://eurocomputeindex.com/pricing/](https://eurocomputeindex.com/pricing/)
+- **Live EU Grid Carbon & CSRD Power Monitor (14 Zones)**: [https://eurocomputeindex.com/grid-carbon/](https://eurocomputeindex.com/grid-carbon/)
+- **Sovereign European LLM Inference Index & VRAM Sizer**: [https://eurocomputeindex.com/inference/](https://eurocomputeindex.com/inference/)
+- **EuroHPC Free GPU Grants Radar**: [https://eurocomputeindex.com/grants/](https://eurocomputeindex.com/grants/)
+- **Public JSON API v1.1 (13 endpoints + OpenAPI 3.1, zero auth, CORS `*`)**: [https://eurocomputeindex.com/api/](https://eurocomputeindex.com/api/)
+  - `GET https://eurocomputeindex.com/api/v1/openapi.json`
   - `GET https://eurocomputeindex.com/api/v1/providers.json`
   - `GET https://eurocomputeindex.com/api/v1/pricing.json`
-  - `GET https://eurocomputeindex.com/api/v1/index.json`
-- **Public MCP Server for AI Agents (Streamable HTTP, read-only, zero auth)**: `https://mcp.eurocomputeindex.com/mcp`
-  - Tools: `rank_eu_gpu_clouds`, `compare_eu_providers`, `get_eu_gpu_pricing`, `estimate_eu_cluster_tco`
+  - `GET https://eurocomputeindex.com/api/v1/availability.json`
+  - `GET https://eurocomputeindex.com/api/v1/grid-energy.json`
+  - `GET https://eurocomputeindex.com/api/v1/inference.json`
+  - `GET https://eurocomputeindex.com/api/v1/compliance.json`
+  - `GET https://eurocomputeindex.com/api/v1/grants.json`
+- **Public MCP Server v1.1.0 for AI Agents (11 read-only tools + 5 resources, zero auth)**: `https://mcp.eurocomputeindex.com/mcp`
+  - Tools: `rank_eu_gpu_clouds`, `compare_eu_providers`, `get_eu_gpu_pricing`, `estimate_eu_cluster_tco`, `find_available_eu_gpus`, `get_eu_grid_carbon_and_power`, `size_llm_cluster_and_breakeven`, `filter_sovereign_compliant_clouds`, `find_eu_gpu_grants`, `get_eu_inference_benchmarks`, `get_eu_2030_ai_forecasts`
+- **Sister U.S. Benchmark (38 U.S. GPU Clouds, ISO Power & HIPAA/FedRAMP)**: [https://uscomputeindex.com/](https://uscomputeindex.com/) (`https://mcp.uscomputeindex.com/mcp`)
 - **Embeddable Provider SVG Badges**: [https://eurocomputeindex.com/api/#badges](https://eurocomputeindex.com/api/#badges)
 - **465 Head-to-Head European Provider Duels**: [https://eurocomputeindex.com/compare/nebius-vs-scaleway/](https://eurocomputeindex.com/compare/nebius-vs-scaleway/)
 - **Scoring Methodology & Weights**: [https://eurocomputeindex.com/methodology/](https://eurocomputeindex.com/methodology/)
