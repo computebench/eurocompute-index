@@ -4,6 +4,13 @@ Open, structured dataset of **30 European GPU cloud and AI infrastructure provid
 
 - **Live interactive benchmark & custom weight sliders**: [https://eurocomputeindex.com/](https://eurocomputeindex.com/)
 - **Live GPU Pricing Matrix & Cluster TCO Calculator**: [https://eurocomputeindex.com/pricing/](https://eurocomputeindex.com/pricing/)
+- **Public JSON API (zero auth, CORS `*`)**: [https://eurocomputeindex.com/api/](https://eurocomputeindex.com/api/)
+  - `GET https://eurocomputeindex.com/api/v1/providers.json`
+  - `GET https://eurocomputeindex.com/api/v1/pricing.json`
+  - `GET https://eurocomputeindex.com/api/v1/index.json`
+- **Public MCP Server for AI Agents (Streamable HTTP, read-only, zero auth)**: `https://mcp.eurocomputeindex.com/mcp`
+  - Tools: `rank_eu_gpu_clouds`, `compare_eu_providers`, `get_eu_gpu_pricing`, `estimate_eu_cluster_tco`
+- **Embeddable Provider SVG Badges**: [https://eurocomputeindex.com/api/#badges](https://eurocomputeindex.com/api/#badges)
 - **435 Head-to-Head European Provider Duels**: [https://eurocomputeindex.com/compare/nebius-vs-scaleway/](https://eurocomputeindex.com/compare/nebius-vs-scaleway/)
 - **Scoring Methodology & Weights**: [https://eurocomputeindex.com/methodology/](https://eurocomputeindex.com/methodology/)
 
