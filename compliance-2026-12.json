@@ -1,0 +1,843 @@
+{
+  "meta": {
+    "name": "EuroCompute Index — Sovereign Legal, CLOUD Act & Regulatory Compliance Matrix",
+    "updatedAt": "2026-12-05",
+    "license": "CC-BY-4.0",
+    "attribution": "https://eurocomputeindex.com/",
+    "totalProviders": 31,
+    "cloudActImmuneCount": 26,
+    "secnumcloudQualifiedCount": 3,
+    "bsiC5Count": 4,
+    "hdsHealthcareCount": 6,
+    "doraFinanceReadyCount": 20
+  },
+  "providers": [
+    {
+      "slug": "nebius",
+      "name": "Nebius",
+      "hqCountry": "Netherlands",
+      "flag": "🇳🇱",
+      "ultimateParent": "Nebius Group N.V. (NASDAQ: NBIS)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR DPA",
+        "HIPAA"
+      ],
+      "legalSummary": {
+        "en": "Dutch N.V. headquartered in Amsterdam (NASDAQ-listed, non-US incorporated) operating wholly-owned EU datacenters in Finland and France outside US CLOUD Act parent control.",
+        "fr": "Société de droit néerlandais (N.V.) basée à Amsterdam (cotée au NASDAQ mais immatriculée aux Pays-Bas), datacenters propres en Finlande et France hors contrôle US CLOUD Act."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/nebius/"
+    },
+    {
+      "slug": "scaleway",
+      "name": "Scaleway",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "iliad Group (France)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "in-qualification",
+      "bsiC5": false,
+      "hdsHealthcare": true,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2",
+        "GDPR",
+        "SecNumCloud (roadmap)"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (iliad Group (France), France) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (iliad Group (France), France) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/scaleway/"
+    },
+    {
+      "slug": "ovhcloud",
+      "name": "OVHcloud",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "OVH Groupe S.A. (Euronext Paris)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "qualified-iaas-or-private",
+      "bsiC5": true,
+      "hdsHealthcare": true,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "SecNumCloud (Private Cloud)",
+        "ISO 27001/27017/27018",
+        "HDS",
+        "BSI C5",
+        "SOC 2"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (OVH Groupe S.A. (Euronext Paris), France) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (OVH Groupe S.A. (Euronext Paris), France) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/ovhcloud/"
+    },
+    {
+      "slug": "verda",
+      "name": "Verda (ex-DataCrunch)",
+      "hqCountry": "Finland",
+      "flag": "🇫🇮",
+      "ultimateParent": "Verda Cloud Oy (Finland)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Verda Cloud Oy (Finland), Finland) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Verda Cloud Oy (Finland), Finland) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/verda/"
+    },
+    {
+      "slug": "nscale",
+      "name": "Nscale",
+      "hqCountry": "United Kingdom",
+      "flag": "🇬🇧",
+      "ultimateParent": "Nscale Global Holdings (UK)",
+      "cloudActStatus": "uk-adequacy-jurisdiction",
+      "extraterritorialImmunity": false,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 (in progress/enterprise)",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "UK-incorporated entity (Nscale Global Holdings (UK)) covered by EU-UK GDPR adequacy; DPOs in regulated EU public/defense sectors should review UK IPA & US-UK Data Access Agreement scope.",
+        "fr": "Entité de droit britannique (Nscale Global Holdings (UK)) couverte par l’adéquation RGPD UE-UK ; pour le secteur public/défense UE, vérifier le périmètre UK IPA & accord US-UK."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/nscale/"
+    },
+    {
+      "slug": "taiga-cloud",
+      "name": "Taiga Cloud (Northern Data)",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "ultimateParent": "Northern Data Group (Germany)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "GDPR DPA",
+        "Carbon-Neutral Audited"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Northern Data Group (Germany), Germany) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Northern Data Group (Germany), Germany) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/taiga-cloud/"
+    },
+    {
+      "slug": "evroc",
+      "name": "Evroc",
+      "hqCountry": "Sweden",
+      "flag": "🇸🇪",
+      "ultimateParent": "evroc AB (Sweden)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "in-qualification",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "GDPR / EU AI Act aligned",
+        "SecNumCloud (targeted)"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (evroc AB (Sweden), Sweden) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (evroc AB (Sweden), Sweden) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/evroc/"
+    },
+    {
+      "slug": "outscale",
+      "name": "Outscale (Dassault Systèmes)",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "Dassault Systèmes (France)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "qualified-iaas-or-private",
+      "bsiC5": false,
+      "hdsHealthcare": true,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "SecNumCloud 3.2",
+        "ISO 27001/27017/27018",
+        "HDS",
+        "CISPE",
+        "GAIA-X"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Dassault Systèmes (France), France) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Dassault Systèmes (France), France) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/outscale/"
+    },
+    {
+      "slug": "stackit",
+      "name": "STACKIT (Schwarz Group)",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "ultimateParent": "Schwarz Gruppe (Germany)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": true,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "ISO 27017/27018",
+        "GAIA-X"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Schwarz Gruppe (Germany), Germany) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Schwarz Gruppe (Germany), Germany) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/stackit/"
+    },
+    {
+      "slug": "ionos",
+      "name": "IONOS Cloud",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "ultimateParent": "United Internet AG (Germany)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": true,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "BSI C5",
+        "ISO 27001",
+        "ISO 27017/27018",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (United Internet AG (Germany), Germany) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (United Internet AG (Germany), Germany) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/ionos/"
+    },
+    {
+      "slug": "exoscale",
+      "name": "Exoscale",
+      "hqCountry": "Switzerland",
+      "flag": "🇨🇭",
+      "ultimateParent": "A1 Telekom Austria Group",
+      "cloudActStatus": "immune-swiss",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": true,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "ISO 27017/27018",
+        "FINMA-ready (CH)",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "Swiss legal jurisdiction (A1 Telekom Austria Group) governed by the Swiss Federal Act on Data Protection (FADP/LPD) with EU GDPR adequacy and zero US parent exposure.",
+        "fr": "Juridiction suisse (A1 Telekom Austria Group) soumise à la LPD fédérale avec décision d’adéquation RGPD UE et aucune maison-mère américaine."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/exoscale/"
+    },
+    {
+      "slug": "swi-compute",
+      "name": "SWI Compute",
+      "hqCountry": "Luxembourg",
+      "flag": "🇱🇺",
+      "ultimateParent": "SWI Group / SWI Compute Holding S.à r.l.",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001 (targeted)",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (SWI Group / SWI Compute Holding S.à r.l., Luxembourg) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (SWI Group / SWI Compute Holding S.à r.l., Luxembourg) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/swi-compute/"
+    },
+    {
+      "slug": "mistral-compute",
+      "name": "Mistral Compute",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "Mistral AI (France) / Bpifrance & NVIDIA partners",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Mistral AI (France) / Bpifrance & NVIDIA partners, France) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Mistral AI (France) / Bpifrance & NVIDIA partners, France) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/mistral-compute/"
+    },
+    {
+      "slug": "gcore",
+      "name": "Gcore",
+      "hqCountry": "Luxembourg",
+      "flag": "🇱🇺",
+      "ultimateParent": "G-Core Labs S.A. (Luxembourg)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "PCI DSS",
+        "SOC 2",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (G-Core Labs S.A. (Luxembourg), Luxembourg) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (G-Core Labs S.A. (Luxembourg), Luxembourg) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/gcore/"
+    },
+    {
+      "slug": "infomaniak",
+      "name": "Infomaniak",
+      "hqCountry": "Switzerland",
+      "flag": "🇨🇭",
+      "ultimateParent": "Infomaniak Network SA (Switzerland)",
+      "cloudActStatus": "immune-swiss",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": true,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "ISO 50001",
+        "ISO 14001",
+        "FINMA-aligned",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "Swiss legal jurisdiction (Infomaniak Network SA (Switzerland)) governed by the Swiss Federal Act on Data Protection (FADP/LPD) with EU GDPR adequacy and zero US parent exposure.",
+        "fr": "Juridiction suisse (Infomaniak Network SA (Switzerland)) soumise à la LPD fédérale avec décision d’adéquation RGPD UE et aucune maison-mère américaine."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/infomaniak/"
+    },
+    {
+      "slug": "seeweb",
+      "name": "Seeweb",
+      "hqCountry": "Italy",
+      "flag": "🇮🇹",
+      "ultimateParent": "Seeweb S.r.l. (Italy)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": true,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ACN Qualified (Italy)",
+        "ISO 27001/27017/27018",
+        "CISPE",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Seeweb S.r.l. (Italy), Italy) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Seeweb S.r.l. (Italy), Italy) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/seeweb/"
+    },
+    {
+      "slug": "cloudferro",
+      "name": "CloudFerro",
+      "hqCountry": "Poland",
+      "flag": "🇵🇱",
+      "ultimateParent": "CloudFerro S.A. (Poland)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001/27017/27018",
+        "ISO 22301",
+        "CISPE",
+        "GAIA-X"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (CloudFerro S.A. (Poland), Poland) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (CloudFerro S.A. (Poland), Poland) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/cloudferro/"
+    },
+    {
+      "slug": "genesis-cloud",
+      "name": "Genesis Cloud",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "ultimateParent": "Genesis Cloud GmbH (Germany)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Genesis Cloud GmbH (Germany), Germany) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Genesis Cloud GmbH (Germany), Germany) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/genesis-cloud/"
+    },
+    {
+      "slug": "s3ns",
+      "name": "S3NS (Thales + Google Cloud)",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "Thales (France) / Google Cloud tech",
+      "cloudActStatus": "mitigated-eu-jv-us-tech",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "in-qualification",
+      "bsiC5": false,
+      "hdsHealthcare": true,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SecNumCloud (PREMI3NS target)",
+        "HDS",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "100% French-owned joint venture (Thales (France) / Google Cloud tech) operating licensed US cloud technology in isolated French datacenters targeting ANSSI SecNumCloud 3.2.",
+        "fr": "Co-entreprise à actionnariat 100 % français (Thales (France) / Google Cloud tech) opérant sous licence technologique américaine isolée en France avec cible ANSSI SecNumCloud 3.2."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/s3ns/"
+    },
+    {
+      "slug": "ori",
+      "name": "Ori",
+      "hqCountry": "United Kingdom",
+      "flag": "🇬🇧",
+      "ultimateParent": "Ori Industries Ltd (United Kingdom)",
+      "cloudActStatus": "uk-adequacy-jurisdiction",
+      "extraterritorialImmunity": false,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "UK-incorporated entity (Ori Industries Ltd (United Kingdom)) covered by EU-UK GDPR adequacy; DPOs in regulated EU public/defense sectors should review UK IPA & US-UK Data Access Agreement scope.",
+        "fr": "Entité de droit britannique (Ori Industries Ltd (United Kingdom)) couverte par l’adéquation RGPD UE-UK ; pour le secteur public/défense UE, vérifier le périmètre UK IPA & accord US-UK."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/ori/"
+    },
+    {
+      "slug": "hyperstack",
+      "name": "Hyperstack (NexGen Cloud)",
+      "hqCountry": "United Kingdom",
+      "flag": "🇬🇧",
+      "ultimateParent": "NexGen Cloud Ltd (United Kingdom)",
+      "cloudActStatus": "uk-adequacy-jurisdiction",
+      "extraterritorialImmunity": false,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "UK-incorporated entity (NexGen Cloud Ltd (United Kingdom)) covered by EU-UK GDPR adequacy; DPOs in regulated EU public/defense sectors should review UK IPA & US-UK Data Access Agreement scope.",
+        "fr": "Entité de droit britannique (NexGen Cloud Ltd (United Kingdom)) couverte par l’adéquation RGPD UE-UK ; pour le secteur public/défense UE, vérifier le périmètre UK IPA & accord US-UK."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/hyperstack/"
+    },
+    {
+      "slug": "fluidstack",
+      "name": "Fluidstack",
+      "hqCountry": "United Kingdom",
+      "flag": "🇬🇧",
+      "ultimateParent": "Fluidstack Ltd (United Kingdom / France)",
+      "cloudActStatus": "uk-adequacy-jurisdiction",
+      "extraterritorialImmunity": false,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "UK-incorporated entity (Fluidstack Ltd (United Kingdom / France)) covered by EU-UK GDPR adequacy; DPOs in regulated EU public/defense sectors should review UK IPA & US-UK Data Access Agreement scope.",
+        "fr": "Entité de droit britannique (Fluidstack Ltd (United Kingdom / France)) couverte par l’adéquation RGPD UE-UK ; pour le secteur public/défense UE, vérifier le périmètre UK IPA & accord US-UK."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/fluidstack/"
+    },
+    {
+      "slug": "cudo-compute",
+      "name": "Cudo Compute",
+      "hqCountry": "United Kingdom",
+      "flag": "🇬🇧",
+      "ultimateParent": "Cudo Ventures Ltd (United Kingdom)",
+      "cloudActStatus": "uk-adequacy-jurisdiction",
+      "extraterritorialImmunity": false,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SOC 2",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "UK-incorporated entity (Cudo Ventures Ltd (United Kingdom)) covered by EU-UK GDPR adequacy; DPOs in regulated EU public/defense sectors should review UK IPA & US-UK Data Access Agreement scope.",
+        "fr": "Entité de droit britannique (Cudo Ventures Ltd (United Kingdom)) couverte par l’adéquation RGPD UE-UK ; pour le secteur public/défense UE, vérifier le périmètre UK IPA & accord US-UK."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/cudo-compute/"
+    },
+    {
+      "slug": "open-telekom-cloud",
+      "name": "Open Telekom Cloud (Deutsche Telekom)",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "ultimateParent": "Deutsche Telekom AG / T-Systems (Germany)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": true,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001/27017/27018",
+        "TISAX (Automotive)",
+        "SOC 2",
+        "GAIA-X"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Deutsche Telekom AG / T-Systems (Germany), Germany) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Deutsche Telekom AG / T-Systems (Germany), Germany) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/open-telekom-cloud/"
+    },
+    {
+      "slug": "numspot",
+      "name": "NumSpot",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "Docaposte / Dassault Systèmes / Bouygues Telecom / Banque des Territoires",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "qualified-iaas-or-private",
+      "bsiC5": false,
+      "hdsHealthcare": true,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "SecNumCloud (IaaS foundation / PaaS track)",
+        "HDS",
+        "ISO 27001",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Docaposte / Dassault Systèmes / Bouygues Telecom / Banque des Territoires, France) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Docaposte / Dassault Systèmes / Bouygues Telecom / Banque des Territoires, France) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/numspot/"
+    },
+    {
+      "slug": "bleu",
+      "name": "Bleu (Orange + Capgemini)",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "ultimateParent": "Orange & Capgemini (France) / Microsoft tech",
+      "cloudActStatus": "mitigated-eu-jv-us-tech",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "in-qualification",
+      "bsiC5": false,
+      "hdsHealthcare": true,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "SecNumCloud (target qualification)",
+        "HDS",
+        "GDPR"
+      ],
+      "legalSummary": {
+        "en": "100% French-owned joint venture (Orange & Capgemini (France) / Microsoft tech) operating licensed US cloud technology in isolated French datacenters targeting ANSSI SecNumCloud 3.2.",
+        "fr": "Co-entreprise à actionnariat 100 % français (Orange & Capgemini (France) / Microsoft tech) opérant sous licence technologique américaine isolée en France avec cible ANSSI SecNumCloud 3.2."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/bleu/"
+    },
+    {
+      "slug": "swisscom",
+      "name": "Swisscom (Swiss AI Platform)",
+      "hqCountry": "Switzerland",
+      "flag": "🇨🇭",
+      "ultimateParent": "Swisscom AG (Switzerland — majority Swiss Confederation)",
+      "cloudActStatus": "immune-swiss",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": true,
+      "acnItalyQualified": false,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "FINMA Compliant",
+        "SOC 2",
+        "Tier IV Datacenters"
+      ],
+      "legalSummary": {
+        "en": "Swiss legal jurisdiction (Swisscom AG (Switzerland — majority Swiss Confederation)) governed by the Swiss Federal Act on Data Protection (FADP/LPD) with EU GDPR adequacy and zero US parent exposure.",
+        "fr": "Juridiction suisse (Swisscom AG (Switzerland — majority Swiss Confederation)) soumise à la LPD fédérale avec décision d’adéquation RGPD UE et aucune maison-mère américaine."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/swisscom/"
+    },
+    {
+      "slug": "aruba-cloud",
+      "name": "Aruba Cloud",
+      "hqCountry": "Italy",
+      "flag": "🇮🇹",
+      "ultimateParent": "Aruba S.p.A. (Italy)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": true,
+      "doraFinanceReady": true,
+      "nis2Ready": true,
+      "certifications": [
+        "ACN Qualified (Italy)",
+        "ISO 27001/27017/27018",
+        "Rating 4 (Tier IV)",
+        "CISPE",
+        "GAIA-X"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Aruba S.p.A. (Italy), Italy) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Aruba S.p.A. (Italy), Italy) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/aruba-cloud/"
+    },
+    {
+      "slug": "leafcloud",
+      "name": "Leafcloud",
+      "hqCountry": "Netherlands",
+      "flag": "🇳🇱",
+      "ultimateParent": "Leafcloud B.V. (Netherlands)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "GDPR DPA",
+        "Audited Circular Carbon Savings"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Leafcloud B.V. (Netherlands), Netherlands) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Leafcloud B.V. (Netherlands), Netherlands) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/leafcloud/"
+    },
+    {
+      "slug": "hetzner",
+      "name": "Hetzner",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "ultimateParent": "Hetzner Online GmbH (Germany)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO 27001",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (Hetzner Online GmbH (Germany), Germany) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (Hetzner Online GmbH (Germany), Germany) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/hetzner/"
+    },
+    {
+      "slug": "upcloud",
+      "name": "UpCloud",
+      "hqCountry": "Finland",
+      "flag": "🇫🇮",
+      "ultimateParent": "UpCloud Oy (Finland)",
+      "cloudActStatus": "immune-eu-eea",
+      "extraterritorialImmunity": true,
+      "secnumcloud": "not-targeted",
+      "bsiC5": false,
+      "hdsHealthcare": false,
+      "finmaSwissReady": false,
+      "acnItalyQualified": false,
+      "doraFinanceReady": false,
+      "nis2Ready": true,
+      "certifications": [
+        "ISO/IEC 27001:2022 (Kiwa)",
+        "CISPE Code of Conduct",
+        "PiTuKri (audited)",
+        "GDPR DPA"
+      ],
+      "legalSummary": {
+        "en": "100% EU/EEA corporate chain (UpCloud Oy (Finland), Finland) free from US CLOUD Act & FISA 702 extraterritorial parent compulsion.",
+        "fr": "Chaîne capitalistique 100 % UE/EEE (UpCloud Oy (Finland), Finland) non soumise aux injonctions extraterritoriales US CLOUD Act / FISA 702."
+      },
+      "dossierUrl": "https://eurocomputeindex.com/providers/upcloud/"
+    }
+  ]
+}

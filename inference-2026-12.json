@@ -1,0 +1,1411 @@
+{
+  "meta": {
+    "name": "EuroCompute Index — European Sovereign Inference APIs & Token Economics",
+    "license": "CC-BY-4.0",
+    "attribution": "https://eurocomputeindex.com/inference/",
+    "polledAt": "2026-12-05T21:41:52.592Z",
+    "ovhCatalogSyncedCount": 33,
+    "currency": "EUR",
+    "unit": "per 1M tokens (ex-VAT)",
+    "providerCount": 8,
+    "offerCount": 32
+  },
+  "providers": [
+    {
+      "slug": "mistral-la-plateforme",
+      "providerSlug": "mistral-compute",
+      "name": "Mistral La Plateforme (EU)",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "inferenceRegions": [
+        "Paris / EU Dedicated"
+      ],
+      "jurisdiction": "EU (French SAS — 100% CLOUD Act immune)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "zdrNote": {
+        "en": "Zero Data Retention available on commercial API / Enterprise workspaces; +10% for pinned EU-only routing.",
+        "fr": "Zero Data Retention sur les espaces API payants / Enterprise ; option +10 % pour le routage strictement UE."
+      },
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR EU Routing"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://api.mistral.ai/v1",
+      "docsUrl": "https://docs.mistral.ai/",
+      "gatewayRttMs": 477,
+      "models": [
+        {
+          "modelId": "mistral-large-latest",
+          "family": "Mistral Large 4",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.7,
+          "outputEurPer1M": 2.1,
+          "contextK": 256,
+          "measuredTtftMs": 481,
+          "measuredTokPerSec": 116.7
+        },
+        {
+          "modelId": "mistral-small-latest",
+          "family": "Mistral Small 4 (2603)",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.15,
+          "outputEurPer1M": 0.6,
+          "contextK": 128,
+          "measuredTtftMs": 379,
+          "measuredTokPerSec": 198.2
+        },
+        {
+          "modelId": "codestral-latest",
+          "family": "Codestral",
+          "category": "coding",
+          "inputEurPer1M": 0.3,
+          "outputEurPer1M": 0.9,
+          "contextK": 256,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "pixtral-large-latest",
+          "family": "Pixtral Large",
+          "category": "multimodal",
+          "inputEurPer1M": 2,
+          "outputEurPer1M": 6,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "scaleway-generative-apis",
+      "providerSlug": "scaleway",
+      "name": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "inferenceRegions": [
+        "Paris (fr-par)"
+      ],
+      "jurisdiction": "EU (iliad Group, France — 100% CLOUD Act immune)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "zdrNote": {
+        "en": "Zero prompt logging and zero model training by default; hosted in Paris datacenters (-50% Batch API).",
+        "fr": "Aucune conservation des prompts ni ré-entraînement par défaut ; hébergé à Paris (-50 % en Batch API)."
+      },
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://api.scaleway.ai/v1",
+      "docsUrl": "https://www.scaleway.com/en/generative-apis/",
+      "gatewayRttMs": 142,
+      "models": [
+        {
+          "modelId": "deepseek-v4.1-flash-1017",
+          "family": "DeepSeek V4.1 Flash",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.6,
+          "outputEurPer1M": 1.8,
+          "contextK": 256,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "qwen3.5-397b-a17b",
+          "family": "Qwen3.5 397B-A17B",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.6,
+          "outputEurPer1M": 3.6,
+          "contextK": 256,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "llama-3.3-70b-instruct",
+          "family": "Llama 3.3 70B Instruct",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.9,
+          "outputEurPer1M": 0.9,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "qwen3.6-35b-a3b",
+          "family": "Qwen3.6 35B-A3B",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.25,
+          "outputEurPer1M": 1.5,
+          "contextK": 256,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "mistral-small-3.2-24b-instruct-2506",
+          "family": "Mistral Small 3.2 (24B)",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.15,
+          "outputEurPer1M": 0.35,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "gemma-4-26b-a4b-it",
+          "family": "Gemma 4 26B-A4B",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.25,
+          "outputEurPer1M": 0.5,
+          "contextK": 256,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "ovhcloud-ai-endpoints",
+      "providerSlug": "ovhcloud",
+      "name": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "flag": "🇫🇷",
+      "inferenceRegions": [
+        "Gravelines (GRA, France)"
+      ],
+      "jurisdiction": "EU (OVH Groupe SA, France — 100% CLOUD Act immune)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "zdrNote": {
+        "en": "Strict zero data storage and zero training on customer prompts; 33 live models synced directly from OVH Kepler API.",
+        "fr": "Zéro stockage des prompts et zéro ré-entraînement ; 33 modèles synchronisés en direct depuis l’API Kepler OVHcloud."
+      },
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "docsUrl": "https://endpoints.ai.cloud.ovh.net/",
+      "gatewayRttMs": 52,
+      "models": [
+        {
+          "modelId": "DeepSeek-V4.1-Flash-1017",
+          "family": "DeepSeek V4.1 Flash",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.29,
+          "outputEurPer1M": 1.15,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "Qwen3.5-397B-A17B",
+          "family": "Qwen3.5 397B-A17B",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.65,
+          "outputEurPer1M": 3.91,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "Meta-Llama-3_3-70B-Instruct",
+          "family": "Llama 3.3 70B Instruct",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.68,
+          "outputEurPer1M": 0.68,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "gpt-oss-120b",
+          "family": "gpt-oss-120b",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.08,
+          "outputEurPer1M": 0.43,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "Mistral-Small-3.2-24B-Instruct-2506",
+          "family": "Mistral Small 3.2 (24B)",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.09,
+          "outputEurPer1M": 0.29,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "gemma-4-26b-a4b",
+          "family": "Gemma 4 26B-A4B",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.09,
+          "outputEurPer1M": 0.38,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "ionos-ai-model-hub",
+      "providerSlug": "ionos",
+      "name": "IONOS AI Model Hub",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "inferenceRegions": [
+        "Berlin / Frankfurt (Germany)"
+      ],
+      "jurisdiction": "EU (IONOS Group SE, Germany — 100% CLOUD Act immune)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "zdrNote": {
+        "en": "Stateless German inference: zero logging, zero prompt caching on disk, BSI C5 Type 2 sovereign cloud.",
+        "fr": "Inférence sans état en Allemagne : zéro journalisation des prompts, cloud souverain certifié BSI C5 Type 2."
+      },
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://openai.inference.de-txl.ionos.com/v1",
+      "docsUrl": "https://cloud.ionos.com/managed/ai-model-hub",
+      "gatewayRttMs": 185,
+      "models": [
+        {
+          "modelId": "Qwen3.5-397B-A17B",
+          "family": "Qwen3.5 397B-A17B",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.6,
+          "outputEurPer1M": 3.6,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "meta-llama/Llama-3.3-70B-Instruct",
+          "family": "Llama 3.3 70B Instruct",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.65,
+          "outputEurPer1M": 0.65,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "gpt-oss-120b",
+          "family": "gpt-oss-120b",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.15,
+          "outputEurPer1M": 0.65,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "Qwen3-Coder-Next-80B",
+          "family": "Qwen3 Coder Next 80B",
+          "category": "coding",
+          "inputEurPer1M": 0.15,
+          "outputEurPer1M": 0.8,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "mistralai/Mistral-Small-24B-Instruct",
+          "family": "Mistral Small 3.2 (24B)",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.1,
+          "outputEurPer1M": 0.3,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "nebius-token-factory",
+      "providerSlug": "nebius",
+      "name": "Nebius Token Factory (EU)",
+      "hqCountry": "Netherlands",
+      "flag": "🇳🇱",
+      "inferenceRegions": [
+        "Mäntsälä (Finland)",
+        "Paris (France)"
+      ],
+      "jurisdiction": "EU (Nebius Group N.V., Amsterdam — non-US parent)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "zdrNote": {
+        "en": "Zero Data Retention policy option available in console; ultra-low token pricing on Finnish/French Hopper & Blackwell clusters.",
+        "fr": "Option Zero Data Retention activable dans la console ; tarifs ultra-compétitifs sur clusters Hopper & Blackwell en Finlande/France."
+      },
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://api.studio.nebius.com/v1",
+      "docsUrl": "https://studio.nebius.com/",
+      "gatewayRttMs": 129,
+      "models": [
+        {
+          "modelId": "deepseek-ai/DeepSeek-V4-Pro",
+          "family": "DeepSeek V4 Pro",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.92,
+          "outputEurPer1M": 3.68,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "openai/gpt-oss-120b",
+          "family": "gpt-oss-120b",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.14,
+          "outputEurPer1M": 0.55,
+          "contextK": 128,
+          "measuredTtftMs": 195,
+          "measuredTokPerSec": 241.7
+        },
+        {
+          "modelId": "Qwen/Qwen3.8-27B",
+          "family": "Qwen3.8 27B",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.28,
+          "outputEurPer1M": 0.85,
+          "contextK": 128,
+          "measuredTtftMs": 490,
+          "measuredTokPerSec": 680.8
+        },
+        {
+          "modelId": "meta-llama/Llama-3.3-70B-Instruct",
+          "family": "Llama 3.3 70B Instruct",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.23,
+          "outputEurPer1M": 0.69,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "stackit-ai-model-serving",
+      "providerSlug": "stackit",
+      "name": "STACKIT AI Model Serving",
+      "hqCountry": "Germany",
+      "flag": "🇩🇪",
+      "inferenceRegions": [
+        "Germany (eu01)"
+      ],
+      "jurisdiction": "EU (Schwarz Digits KG, Germany — 100% CLOUD Act immune)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "zdrNote": {
+        "en": "German enterprise sovereign inference operated by Schwarz Group; zero customer prompt retention.",
+        "fr": "Inférence souveraine allemande opérée par le groupe Schwarz ; aucune conservation des prompts clients."
+      },
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "ISO 27017",
+        "GDPR"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1",
+      "docsUrl": "https://www.stackit.de/en/product/ai-model-serving/",
+      "gatewayRttMs": 201,
+      "models": [
+        {
+          "modelId": "llama-3.3-70b-instruct",
+          "family": "Llama 3.3 70B Instruct",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.45,
+          "outputEurPer1M": 0.65,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "gemma-4-26b-a4b",
+          "family": "Gemma 4 26B-A4B",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.45,
+          "outputEurPer1M": 0.65,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "infomaniak-ai-tools",
+      "providerSlug": "infomaniak",
+      "name": "Infomaniak AI Tools",
+      "hqCountry": "Switzerland",
+      "flag": "🇨🇭",
+      "inferenceRegions": [
+        "Geneva / Winterthur (Switzerland)"
+      ],
+      "jurisdiction": "Switzerland (Infomaniak Network SA — Swiss FADP / LPD, non-US)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "zdrNote": {
+        "en": "100% Swiss-hosted on renewable hydro energy with heat recovery; billed in CHF/EUR with strict Swiss privacy.",
+        "fr": "Hébergé à 100 % en Suisse à l’énergie hydraulique avec récupération de chaleur ; confidentialité LPD stricte."
+      },
+      "certifications": [
+        "ISO 27001",
+        "ISO 14001",
+        "Swiss FADP / LPD",
+        "GDPR"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://api.infomaniak.com/1/ai",
+      "docsUrl": "https://www.infomaniak.com/en/hosting/ai-tools",
+      "gatewayRttMs": 135,
+      "models": [
+        {
+          "modelId": "qwen3.5-122b-a10b-fp8",
+          "family": "Qwen3.5 122B-A10B FP8",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.53,
+          "outputEurPer1M": 1.7,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "llama-3.3-70b-instruct",
+          "family": "Llama 3.3 70B Instruct",
+          "category": "general-instruct",
+          "inputEurPer1M": 0.64,
+          "outputEurPer1M": 0.85,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "mistral-small-24b",
+          "family": "Mistral Small 3.2 (24B)",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.21,
+          "outputEurPer1M": 0.43,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    },
+    {
+      "slug": "berget-ai",
+      "providerSlug": null,
+      "name": "Berget AI",
+      "hqCountry": "Sweden",
+      "flag": "🇸🇪",
+      "inferenceRegions": [
+        "Stockholm / Sweden"
+      ],
+      "jurisdiction": "EU (Berget AI AB, Sweden — zero US subprocessors)",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "zdrNote": {
+        "en": "100% Swedish fossil-free inference designed for Nordic public sector & NIS2 entities (Starter €25/mo commitment).",
+        "fr": "Inférence suédoise 100 % décarbonée conçue pour le secteur public nordique et NIS2 (forfait dès 25 €/mois)."
+      },
+      "certifications": [
+        "GDPR Strict",
+        "NIS2 Aligned",
+        "100% Fossil-Free SE"
+      ],
+      "openaiCompatible": true,
+      "baseUrl": "https://api.berget.ai/v1",
+      "docsUrl": "https://berget.ai/",
+      "gatewayRttMs": 42,
+      "models": [
+        {
+          "modelId": "glm-5.3-flash",
+          "family": "GLM 5.3 Flash",
+          "category": "frontier-reasoning",
+          "inputEurPer1M": 0.35,
+          "outputEurPer1M": 1.1,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        },
+        {
+          "modelId": "mistral-small-24b",
+          "family": "Mistral Small 3.2 (24B)",
+          "category": "fast-instruct",
+          "inputEurPer1M": 0.18,
+          "outputEurPer1M": 0.4,
+          "contextK": 128,
+          "measuredTtftMs": null,
+          "measuredTokPerSec": null
+        }
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "providerSlug": "mistral-la-plateforme",
+      "providerName": "Mistral La Plateforme (EU)",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR EU Routing"
+      ],
+      "gatewayRttMs": 477,
+      "modelId": "mistral-large-latest",
+      "family": "Mistral Large 4",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.7,
+      "outputEurPer1M": 2.1,
+      "contextK": 256,
+      "measuredTtftMs": 481,
+      "measuredTokPerSec": 116.7,
+      "blendedEurPer1M": 1.12
+    },
+    {
+      "providerSlug": "mistral-la-plateforme",
+      "providerName": "Mistral La Plateforme (EU)",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR EU Routing"
+      ],
+      "gatewayRttMs": 477,
+      "modelId": "mistral-small-latest",
+      "family": "Mistral Small 4 (2603)",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.15,
+      "outputEurPer1M": 0.6,
+      "contextK": 128,
+      "measuredTtftMs": 379,
+      "measuredTokPerSec": 198.2,
+      "blendedEurPer1M": 0.28
+    },
+    {
+      "providerSlug": "mistral-la-plateforme",
+      "providerName": "Mistral La Plateforme (EU)",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR EU Routing"
+      ],
+      "gatewayRttMs": 477,
+      "modelId": "codestral-latest",
+      "family": "Codestral",
+      "category": "coding",
+      "inputEurPer1M": 0.3,
+      "outputEurPer1M": 0.9,
+      "contextK": 256,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.48
+    },
+    {
+      "providerSlug": "mistral-la-plateforme",
+      "providerName": "Mistral La Plateforme (EU)",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR EU Routing"
+      ],
+      "gatewayRttMs": 477,
+      "modelId": "pixtral-large-latest",
+      "family": "Pixtral Large",
+      "category": "multimodal",
+      "inputEurPer1M": 2,
+      "outputEurPer1M": 6,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 3.2
+    },
+    {
+      "providerSlug": "scaleway-generative-apis",
+      "providerName": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "gatewayRttMs": 142,
+      "modelId": "deepseek-v4.1-flash-1017",
+      "family": "DeepSeek V4.1 Flash",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.6,
+      "outputEurPer1M": 1.8,
+      "contextK": 256,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.96
+    },
+    {
+      "providerSlug": "scaleway-generative-apis",
+      "providerName": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "gatewayRttMs": 142,
+      "modelId": "qwen3.5-397b-a17b",
+      "family": "Qwen3.5 397B-A17B",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.6,
+      "outputEurPer1M": 3.6,
+      "contextK": 256,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 1.5
+    },
+    {
+      "providerSlug": "scaleway-generative-apis",
+      "providerName": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "gatewayRttMs": 142,
+      "modelId": "llama-3.3-70b-instruct",
+      "family": "Llama 3.3 70B Instruct",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.9,
+      "outputEurPer1M": 0.9,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.9
+    },
+    {
+      "providerSlug": "scaleway-generative-apis",
+      "providerName": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "gatewayRttMs": 142,
+      "modelId": "qwen3.6-35b-a3b",
+      "family": "Qwen3.6 35B-A3B",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.25,
+      "outputEurPer1M": 1.5,
+      "contextK": 256,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.63
+    },
+    {
+      "providerSlug": "scaleway-generative-apis",
+      "providerName": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "gatewayRttMs": 142,
+      "modelId": "mistral-small-3.2-24b-instruct-2506",
+      "family": "Mistral Small 3.2 (24B)",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.15,
+      "outputEurPer1M": 0.35,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.21
+    },
+    {
+      "providerSlug": "scaleway-generative-apis",
+      "providerName": "Scaleway Generative APIs",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS (infra)",
+        "GDPR Strict"
+      ],
+      "gatewayRttMs": 142,
+      "modelId": "gemma-4-26b-a4b-it",
+      "family": "Gemma 4 26B-A4B",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.25,
+      "outputEurPer1M": 0.5,
+      "contextK": 256,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.32
+    },
+    {
+      "providerSlug": "ovhcloud-ai-endpoints",
+      "providerName": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 52,
+      "modelId": "DeepSeek-V4.1-Flash-1017",
+      "family": "DeepSeek V4.1 Flash",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.29,
+      "outputEurPer1M": 1.15,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.55
+    },
+    {
+      "providerSlug": "ovhcloud-ai-endpoints",
+      "providerName": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 52,
+      "modelId": "Qwen3.5-397B-A17B",
+      "family": "Qwen3.5 397B-A17B",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.65,
+      "outputEurPer1M": 3.91,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 1.63
+    },
+    {
+      "providerSlug": "ovhcloud-ai-endpoints",
+      "providerName": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 52,
+      "modelId": "Meta-Llama-3_3-70B-Instruct",
+      "family": "Llama 3.3 70B Instruct",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.68,
+      "outputEurPer1M": 0.68,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.68
+    },
+    {
+      "providerSlug": "ovhcloud-ai-endpoints",
+      "providerName": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 52,
+      "modelId": "gpt-oss-120b",
+      "family": "gpt-oss-120b",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.08,
+      "outputEurPer1M": 0.43,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.19
+    },
+    {
+      "providerSlug": "ovhcloud-ai-endpoints",
+      "providerName": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 52,
+      "modelId": "Mistral-Small-3.2-24B-Instruct-2506",
+      "family": "Mistral Small 3.2 (24B)",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.09,
+      "outputEurPer1M": 0.29,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.15
+    },
+    {
+      "providerSlug": "ovhcloud-ai-endpoints",
+      "providerName": "OVHcloud AI Endpoints",
+      "hqCountry": "France",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "HDS",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 52,
+      "modelId": "gemma-4-26b-a4b",
+      "family": "Gemma 4 26B-A4B",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.09,
+      "outputEurPer1M": 0.38,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.18
+    },
+    {
+      "providerSlug": "ionos-ai-model-hub",
+      "providerName": "IONOS AI Model Hub",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "gatewayRttMs": 185,
+      "modelId": "Qwen3.5-397B-A17B",
+      "family": "Qwen3.5 397B-A17B",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.6,
+      "outputEurPer1M": 3.6,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 1.5
+    },
+    {
+      "providerSlug": "ionos-ai-model-hub",
+      "providerName": "IONOS AI Model Hub",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "gatewayRttMs": 185,
+      "modelId": "meta-llama/Llama-3.3-70B-Instruct",
+      "family": "Llama 3.3 70B Instruct",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.65,
+      "outputEurPer1M": 0.65,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.65
+    },
+    {
+      "providerSlug": "ionos-ai-model-hub",
+      "providerName": "IONOS AI Model Hub",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "gatewayRttMs": 185,
+      "modelId": "gpt-oss-120b",
+      "family": "gpt-oss-120b",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.15,
+      "outputEurPer1M": 0.65,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.3
+    },
+    {
+      "providerSlug": "ionos-ai-model-hub",
+      "providerName": "IONOS AI Model Hub",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "gatewayRttMs": 185,
+      "modelId": "Qwen3-Coder-Next-80B",
+      "family": "Qwen3 Coder Next 80B",
+      "category": "coding",
+      "inputEurPer1M": 0.15,
+      "outputEurPer1M": 0.8,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.35
+    },
+    {
+      "providerSlug": "ionos-ai-model-hub",
+      "providerName": "IONOS AI Model Hub",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "IT-Grundschutz",
+        "GDPR"
+      ],
+      "gatewayRttMs": 185,
+      "modelId": "mistralai/Mistral-Small-24B-Instruct",
+      "family": "Mistral Small 3.2 (24B)",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.1,
+      "outputEurPer1M": 0.3,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.16
+    },
+    {
+      "providerSlug": "nebius-token-factory",
+      "providerName": "Nebius Token Factory (EU)",
+      "hqCountry": "Netherlands",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 129,
+      "modelId": "deepseek-ai/DeepSeek-V4-Pro",
+      "family": "DeepSeek V4 Pro",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.92,
+      "outputEurPer1M": 3.68,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 1.75
+    },
+    {
+      "providerSlug": "nebius-token-factory",
+      "providerName": "Nebius Token Factory (EU)",
+      "hqCountry": "Netherlands",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 129,
+      "modelId": "openai/gpt-oss-120b",
+      "family": "gpt-oss-120b",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.14,
+      "outputEurPer1M": 0.55,
+      "contextK": 128,
+      "measuredTtftMs": 195,
+      "measuredTokPerSec": 241.7,
+      "blendedEurPer1M": 0.26
+    },
+    {
+      "providerSlug": "nebius-token-factory",
+      "providerName": "Nebius Token Factory (EU)",
+      "hqCountry": "Netherlands",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 129,
+      "modelId": "Qwen/Qwen3.8-27B",
+      "family": "Qwen3.8 27B",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.28,
+      "outputEurPer1M": 0.85,
+      "contextK": 128,
+      "measuredTtftMs": 490,
+      "measuredTokPerSec": 680.8,
+      "blendedEurPer1M": 0.45
+    },
+    {
+      "providerSlug": "nebius-token-factory",
+      "providerName": "Nebius Token Factory (EU)",
+      "hqCountry": "Netherlands",
+      "cloudActImmune": true,
+      "zeroDataRetention": "opt-in-zdr",
+      "certifications": [
+        "ISO 27001",
+        "SOC 2 Type II",
+        "GDPR"
+      ],
+      "gatewayRttMs": 129,
+      "modelId": "meta-llama/Llama-3.3-70B-Instruct",
+      "family": "Llama 3.3 70B Instruct",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.23,
+      "outputEurPer1M": 0.69,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.37
+    },
+    {
+      "providerSlug": "stackit-ai-model-serving",
+      "providerName": "STACKIT AI Model Serving",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "ISO 27017",
+        "GDPR"
+      ],
+      "gatewayRttMs": 201,
+      "modelId": "llama-3.3-70b-instruct",
+      "family": "Llama 3.3 70B Instruct",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.45,
+      "outputEurPer1M": 0.65,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.51
+    },
+    {
+      "providerSlug": "stackit-ai-model-serving",
+      "providerName": "STACKIT AI Model Serving",
+      "hqCountry": "Germany",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "BSI C5 Type 2",
+        "ISO 27001",
+        "ISO 27017",
+        "GDPR"
+      ],
+      "gatewayRttMs": 201,
+      "modelId": "gemma-4-26b-a4b",
+      "family": "Gemma 4 26B-A4B",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.45,
+      "outputEurPer1M": 0.65,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.51
+    },
+    {
+      "providerSlug": "infomaniak-ai-tools",
+      "providerName": "Infomaniak AI Tools",
+      "hqCountry": "Switzerland",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "ISO 14001",
+        "Swiss FADP / LPD",
+        "GDPR"
+      ],
+      "gatewayRttMs": 135,
+      "modelId": "qwen3.5-122b-a10b-fp8",
+      "family": "Qwen3.5 122B-A10B FP8",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.53,
+      "outputEurPer1M": 1.7,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.88
+    },
+    {
+      "providerSlug": "infomaniak-ai-tools",
+      "providerName": "Infomaniak AI Tools",
+      "hqCountry": "Switzerland",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "ISO 14001",
+        "Swiss FADP / LPD",
+        "GDPR"
+      ],
+      "gatewayRttMs": 135,
+      "modelId": "llama-3.3-70b-instruct",
+      "family": "Llama 3.3 70B Instruct",
+      "category": "general-instruct",
+      "inputEurPer1M": 0.64,
+      "outputEurPer1M": 0.85,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.7
+    },
+    {
+      "providerSlug": "infomaniak-ai-tools",
+      "providerName": "Infomaniak AI Tools",
+      "hqCountry": "Switzerland",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "ISO 27001",
+        "ISO 14001",
+        "Swiss FADP / LPD",
+        "GDPR"
+      ],
+      "gatewayRttMs": 135,
+      "modelId": "mistral-small-24b",
+      "family": "Mistral Small 3.2 (24B)",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.21,
+      "outputEurPer1M": 0.43,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.28
+    },
+    {
+      "providerSlug": "berget-ai",
+      "providerName": "Berget AI",
+      "hqCountry": "Sweden",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "GDPR Strict",
+        "NIS2 Aligned",
+        "100% Fossil-Free SE"
+      ],
+      "gatewayRttMs": 42,
+      "modelId": "glm-5.3-flash",
+      "family": "GLM 5.3 Flash",
+      "category": "frontier-reasoning",
+      "inputEurPer1M": 0.35,
+      "outputEurPer1M": 1.1,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.57
+    },
+    {
+      "providerSlug": "berget-ai",
+      "providerName": "Berget AI",
+      "hqCountry": "Sweden",
+      "cloudActImmune": true,
+      "zeroDataRetention": "default-zdr",
+      "certifications": [
+        "GDPR Strict",
+        "NIS2 Aligned",
+        "100% Fossil-Free SE"
+      ],
+      "gatewayRttMs": 42,
+      "modelId": "mistral-small-24b",
+      "family": "Mistral Small 3.2 (24B)",
+      "category": "fast-instruct",
+      "inputEurPer1M": 0.18,
+      "outputEurPer1M": 0.4,
+      "contextK": 128,
+      "measuredTtftMs": null,
+      "measuredTokPerSec": null,
+      "blendedEurPer1M": 0.25
+    }
+  ],
+  "sizerPresets": {
+    "models": [
+      {
+        "id": "mistral-small-24b",
+        "name": "Mistral Small 3.2 / 4 (24B Dense)",
+        "totalParamsB": 24,
+        "activeParamsB": 24,
+        "layers": 40,
+        "kvHeads": 8,
+        "headDim": 128,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.12,
+        "typicalApiOutputEurPer1M": 0.35
+      },
+      {
+        "id": "gemma-4-26b-moe",
+        "name": "Gemma 4 26B-A4B (MoE)",
+        "totalParamsB": 26,
+        "activeParamsB": 4,
+        "layers": 42,
+        "kvHeads": 8,
+        "headDim": 128,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.15,
+        "typicalApiOutputEurPer1M": 0.45
+      },
+      {
+        "id": "qwen3.6-35b-a3b",
+        "name": "Qwen3.6 35B-A3B (MoE)",
+        "totalParamsB": 35,
+        "activeParamsB": 3,
+        "layers": 48,
+        "kvHeads": 4,
+        "headDim": 128,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.2,
+        "typicalApiOutputEurPer1M": 1.33
+      },
+      {
+        "id": "llama-3.3-70b",
+        "name": "Llama 3.3 70B Instruct (Dense)",
+        "totalParamsB": 70.6,
+        "activeParamsB": 70.6,
+        "layers": 80,
+        "kvHeads": 8,
+        "headDim": 128,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.65,
+        "typicalApiOutputEurPer1M": 0.68
+      },
+      {
+        "id": "gpt-oss-120b",
+        "name": "gpt-oss-120b (MoE Reasoning)",
+        "totalParamsB": 117,
+        "activeParamsB": 5.1,
+        "layers": 36,
+        "kvHeads": 8,
+        "headDim": 64,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.12,
+        "typicalApiOutputEurPer1M": 0.5
+      },
+      {
+        "id": "qwen3.5-397b-a17b",
+        "name": "Qwen3.5 397B-A17B (Frontier MoE)",
+        "totalParamsB": 397,
+        "activeParamsB": 17,
+        "layers": 64,
+        "kvHeads": 8,
+        "headDim": 128,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.6,
+        "typicalApiOutputEurPer1M": 3.6
+      },
+      {
+        "id": "deepseek-v4-671b",
+        "name": "DeepSeek V4 / V4.1 (671B MoE)",
+        "totalParamsB": 671,
+        "activeParamsB": 37,
+        "layers": 61,
+        "kvHeads": 8,
+        "headDim": 128,
+        "defaultPrecision": "fp8",
+        "typicalApiInputEurPer1M": 0.6,
+        "typicalApiOutputEurPer1M": 1.8
+      }
+    ],
+    "gpus": [
+      {
+        "gpu": "L40S",
+        "vramGb": 48,
+        "memBandwidthTbPerSec": 0.86,
+        "fp8Tflops": 733,
+        "euMedianOnDemandEurHr": 1.45
+      },
+      {
+        "gpu": "RTX PRO 6000",
+        "vramGb": 96,
+        "memBandwidthTbPerSec": 1.8,
+        "fp8Tflops": 1000,
+        "euMedianOnDemandEurHr": 1.82
+      },
+      {
+        "gpu": "H100",
+        "vramGb": 80,
+        "memBandwidthTbPerSec": 3.35,
+        "fp8Tflops": 1979,
+        "euMedianOnDemandEurHr": 3.2
+      },
+      {
+        "gpu": "H200",
+        "vramGb": 141,
+        "memBandwidthTbPerSec": 4.8,
+        "fp8Tflops": 1979,
+        "euMedianOnDemandEurHr": 4.15
+      },
+      {
+        "gpu": "B200",
+        "vramGb": 192,
+        "memBandwidthTbPerSec": 8,
+        "fp8Tflops": 4500,
+        "euMedianOnDemandEurHr": 7.85
+      }
+    ]
+  }
+}

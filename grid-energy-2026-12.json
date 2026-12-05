@@ -1,0 +1,492 @@
+{
+  "meta": {
+    "name": "EuroCompute Index — Live European Grid Power & CSRD Carbon Telemetry",
+    "license": "CC-BY-4.0",
+    "attribution": "https://eurocomputeindex.com/grid-carbon/",
+    "polledAt": "2026-12-05T21:39:05.481Z",
+    "methodology": "IPCC AR5 lifecycle emission factors applied to live ENTSO-E / Fraunhofer ISE Energy-Charts & UK NESO generation mix (CC BY 4.0), multiplied by verified regional AI datacenter PUE.",
+    "csrdAligned": true
+  },
+  "gpuPowerProfiles": [
+    {
+      "gpu": "L40S",
+      "vramGb": 48,
+      "gpuTdpWatts": 350,
+      "systemWattsPerGpu": 455,
+      "embodiedKgCo2PerGpuYr": 165
+    },
+    {
+      "gpu": "RTX PRO 6000",
+      "vramGb": 96,
+      "gpuTdpWatts": 600,
+      "systemWattsPerGpu": 740,
+      "embodiedKgCo2PerGpuYr": 210
+    },
+    {
+      "gpu": "H100",
+      "vramGb": 80,
+      "gpuTdpWatts": 700,
+      "systemWattsPerGpu": 1020,
+      "embodiedKgCo2PerGpuYr": 275
+    },
+    {
+      "gpu": "H200",
+      "vramGb": 141,
+      "gpuTdpWatts": 700,
+      "systemWattsPerGpu": 1050,
+      "embodiedKgCo2PerGpuYr": 295
+    },
+    {
+      "gpu": "B200",
+      "vramGb": 192,
+      "gpuTdpWatts": 1000,
+      "systemWattsPerGpu": 1420,
+      "embodiedKgCo2PerGpuYr": 340
+    }
+  ],
+  "zones": [
+    {
+      "zoneId": "IS",
+      "country": {
+        "en": "Iceland",
+        "fr": "Islande"
+      },
+      "flag": "🇮🇸",
+      "hubs": [
+        "Keflavík",
+        "Akureyri",
+        "Blönduós"
+      ],
+      "typicalDatacenterPue": 1.12,
+      "industrialPpaRefEurPerMwh": 38,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 20,
+      "effectiveDatacenterCarbonGPerItKwh": 22,
+      "liveLowCarbonPct": 100,
+      "liveRenewablePct": 100,
+      "dominantMix": {
+        "en": "70% Hydro · 30% Geothermal (Landsvirkjun)",
+        "fr": "70 % Hydraulique · 30 % Géothermie (Landsvirkjun)"
+      },
+      "sampledAt": "2026-12-05T21:38:02.149Z",
+      "sourceLabel": "Orkustofnun / Landsvirkjun Grid Mix (CC BY 4.0)",
+      "providers": [
+        "verda",
+        "genesis-cloud"
+      ]
+    },
+    {
+      "zoneId": "NO",
+      "country": {
+        "en": "Norway",
+        "fr": "Norvège"
+      },
+      "flag": "🇳🇴",
+      "hubs": [
+        "Oslo",
+        "Glomfjord",
+        "Kristiansand",
+        "Stavanger"
+      ],
+      "typicalDatacenterPue": 1.13,
+      "industrialPpaRefEurPerMwh": 39,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 26,
+      "effectiveDatacenterCarbonGPerItKwh": 29,
+      "liveLowCarbonPct": 99.2,
+      "liveRenewablePct": 99.2,
+      "dominantMix": {
+        "en": "Hydro water reservoir 69% · Hydro Run-of-River 14%",
+        "fr": "Hydro water reservoir 69% · Hydro Run-of-River 14%"
+      },
+      "sampledAt": "2026-12-05T17:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "nscale"
+      ]
+    },
+    {
+      "zoneId": "CH",
+      "country": {
+        "en": "Switzerland",
+        "fr": "Suisse"
+      },
+      "flag": "🇨🇭",
+      "hubs": [
+        "Geneva",
+        "Zurich",
+        "Lugano (CSCS Alps)"
+      ],
+      "typicalDatacenterPue": 1.19,
+      "industrialPpaRefEurPerMwh": 96,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 38,
+      "effectiveDatacenterCarbonGPerItKwh": 45,
+      "liveLowCarbonPct": 96.5,
+      "liveRenewablePct": 68.9,
+      "dominantMix": {
+        "en": "Hydro water reservoir 40% · Nuclear 28%",
+        "fr": "Hydro water reservoir 40% · Nuclear 28%"
+      },
+      "sampledAt": "2026-12-05T18:00:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "infomaniak",
+        "exoscale",
+        "swisscom"
+      ]
+    },
+    {
+      "zoneId": "FI",
+      "country": {
+        "en": "Finland",
+        "fr": "Finlande"
+      },
+      "flag": "🇫🇮",
+      "hubs": [
+        "Mäntsälä",
+        "Helsinki",
+        "Kajaani (LUMI)"
+      ],
+      "typicalDatacenterPue": 1.13,
+      "industrialPpaRefEurPerMwh": 44,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 48,
+      "effectiveDatacenterCarbonGPerItKwh": 54,
+      "liveLowCarbonPct": 97.2,
+      "liveRenewablePct": 74.3,
+      "dominantMix": {
+        "en": "Wind onshore 53% · Nuclear 23%",
+        "fr": "Wind onshore 53% · Nuclear 23%"
+      },
+      "sampledAt": "2026-12-05T17:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "nebius",
+        "verda",
+        "upcloud",
+        "hetzner"
+      ]
+    },
+    {
+      "zoneId": "SE",
+      "country": {
+        "en": "Sweden",
+        "fr": "Suède"
+      },
+      "flag": "🇸🇪",
+      "hubs": [
+        "Piteå (SE1)",
+        "Luleå (SE1)",
+        "Stockholm (SE3)",
+        "Falun"
+      ],
+      "typicalDatacenterPue": 1.13,
+      "industrialPpaRefEurPerMwh": 36,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 57,
+      "effectiveDatacenterCarbonGPerItKwh": 64,
+      "liveLowCarbonPct": 91.8,
+      "liveRenewablePct": 71.9,
+      "dominantMix": {
+        "en": "Wind onshore 41% · Hydro water reservoir 30%",
+        "fr": "Wind onshore 41% · Hydro water reservoir 30%"
+      },
+      "sampledAt": "2026-12-05T17:30:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "upcloud",
+        "evroc"
+      ]
+    },
+    {
+      "zoneId": "FR",
+      "country": {
+        "en": "France",
+        "fr": "France"
+      },
+      "flag": "🇫🇷",
+      "hubs": [
+        "Paris / Île-de-France",
+        "Gravelines",
+        "Strasbourg",
+        "Bruyères-le-Châtel"
+      ],
+      "typicalDatacenterPue": 1.22,
+      "industrialPpaRefEurPerMwh": 68,
+      "dayAheadSpotEurPerMwh": 262.6,
+      "liveCarbonGPerKwh": 67,
+      "effectiveDatacenterCarbonGPerItKwh": 82,
+      "liveLowCarbonPct": 89,
+      "liveRenewablePct": 19.9,
+      "dominantMix": {
+        "en": "Nuclear 69% · Fossil gas 10%",
+        "fr": "Nuclear 69% · Fossil gas 10%"
+      },
+      "sampledAt": "2026-12-05T17:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "ovhcloud",
+        "scaleway",
+        "nebius",
+        "outscale",
+        "numspot",
+        "bleu",
+        "s3ns",
+        "mistral-compute",
+        "fluidstack"
+      ]
+    },
+    {
+      "zoneId": "AT",
+      "country": {
+        "en": "Austria",
+        "fr": "Autriche"
+      },
+      "flag": "🇦🇹",
+      "hubs": [
+        "Vienna"
+      ],
+      "typicalDatacenterPue": 1.24,
+      "industrialPpaRefEurPerMwh": 104,
+      "dayAheadSpotEurPerMwh": 314.5,
+      "liveCarbonGPerKwh": 240,
+      "effectiveDatacenterCarbonGPerItKwh": 298,
+      "liveLowCarbonPct": 55.1,
+      "liveRenewablePct": 55.1,
+      "dominantMix": {
+        "en": "Fossil gas 43% · Hydro Run-of-River 30%",
+        "fr": "Fossil gas 43% · Hydro Run-of-River 30%"
+      },
+      "sampledAt": "2026-12-05T17:30:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "exoscale"
+      ]
+    },
+    {
+      "zoneId": "GB",
+      "country": {
+        "en": "United Kingdom",
+        "fr": "Royaume-Uni"
+      },
+      "flag": "🇬🇧",
+      "hubs": [
+        "London / Slough",
+        "Manchester",
+        "Culham"
+      ],
+      "typicalDatacenterPue": 1.26,
+      "industrialPpaRefEurPerMwh": 138,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 259,
+      "effectiveDatacenterCarbonGPerItKwh": 326,
+      "liveLowCarbonPct": 29.4,
+      "liveRenewablePct": 15.9,
+      "dominantMix": {
+        "en": "gas 65% · nuclear 14%",
+        "fr": "gas 65% · nuclear 14%"
+      },
+      "sampledAt": "2026-12-05T21:30Z",
+      "sourceLabel": "UK NESO Carbon Intensity API (CC BY 4.0)",
+      "providers": [
+        "ori",
+        "fluidstack",
+        "hyperstack",
+        "cudo-compute",
+        "nscale",
+        "ovhcloud",
+        "upcloud"
+      ]
+    },
+    {
+      "zoneId": "ES",
+      "country": {
+        "en": "Spain",
+        "fr": "Espagne"
+      },
+      "flag": "🇪🇸",
+      "hubs": [
+        "Barcelona (MN5)",
+        "Madrid",
+        "Aragon"
+      ],
+      "typicalDatacenterPue": 1.28,
+      "industrialPpaRefEurPerMwh": 74,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 306,
+      "effectiveDatacenterCarbonGPerItKwh": 392,
+      "liveLowCarbonPct": 32.6,
+      "liveRenewablePct": 32.6,
+      "dominantMix": {
+        "en": "Wind & Renewables 33% · Thermal 67%",
+        "fr": "Éolien & Renouvelables 33 % · Thermique 67 %"
+      },
+      "sampledAt": "2026-12-06T22:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Grid Signal / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "upcloud"
+      ]
+    },
+    {
+      "zoneId": "IT",
+      "country": {
+        "en": "Italy",
+        "fr": "Italie"
+      },
+      "flag": "🇮🇹",
+      "hubs": [
+        "Milan / Bergamo",
+        "Arezzo",
+        "Bologna (Leonardo)"
+      ],
+      "typicalDatacenterPue": 1.27,
+      "industrialPpaRefEurPerMwh": 132,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 380,
+      "effectiveDatacenterCarbonGPerItKwh": 483,
+      "liveLowCarbonPct": 24.5,
+      "liveRenewablePct": 24.5,
+      "dominantMix": {
+        "en": "Fossil gas 69% · Wind onshore 12%",
+        "fr": "Fossil gas 69% · Wind onshore 12%"
+      },
+      "sampledAt": "2026-12-05T18:00:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "aruba-cloud",
+        "seeweb"
+      ]
+    },
+    {
+      "zoneId": "DK",
+      "country": {
+        "en": "Denmark",
+        "fr": "Danemark"
+      },
+      "flag": "🇩🇰",
+      "hubs": [
+        "Ballerup",
+        "Odense",
+        "Esbjerg"
+      ],
+      "typicalDatacenterPue": 1.16,
+      "industrialPpaRefEurPerMwh": 79,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 417,
+      "effectiveDatacenterCarbonGPerItKwh": 484,
+      "liveLowCarbonPct": 5.7,
+      "liveRenewablePct": 5.7,
+      "dominantMix": {
+        "en": "Wind & Renewables 6% · Thermal 94%",
+        "fr": "Éolien & Renouvelables 6 % · Thermique 94 %"
+      },
+      "sampledAt": "2026-12-06T22:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Grid Signal / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "upcloud"
+      ]
+    },
+    {
+      "zoneId": "NL",
+      "country": {
+        "en": "Netherlands",
+        "fr": "Pays-Bas"
+      },
+      "flag": "🇳🇱",
+      "hubs": [
+        "Amsterdam",
+        "Rotterdam / Delft"
+      ],
+      "typicalDatacenterPue": 1.21,
+      "industrialPpaRefEurPerMwh": 108,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 542,
+      "effectiveDatacenterCarbonGPerItKwh": 656,
+      "liveLowCarbonPct": 7.4,
+      "liveRenewablePct": 3.9,
+      "dominantMix": {
+        "en": "Fossil gas 66% · Fossil hard coal 24%",
+        "fr": "Fossil gas 66% · Fossil hard coal 24%"
+      },
+      "sampledAt": "2026-12-05T17:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "leafcloud",
+        "scaleway",
+        "open-telekom-cloud",
+        "upcloud"
+      ]
+    },
+    {
+      "zoneId": "DE",
+      "country": {
+        "en": "Germany",
+        "fr": "Allemagne"
+      },
+      "flag": "🇩🇪",
+      "hubs": [
+        "Frankfurt",
+        "Falkenstein",
+        "Nuremberg",
+        "Heilbronn",
+        "Jülich (JUPITER)"
+      ],
+      "typicalDatacenterPue": 1.25,
+      "industrialPpaRefEurPerMwh": 124,
+      "dayAheadSpotEurPerMwh": 272.4,
+      "liveCarbonGPerKwh": 596,
+      "effectiveDatacenterCarbonGPerItKwh": 745,
+      "liveLowCarbonPct": 17.5,
+      "liveRenewablePct": 17.5,
+      "dominantMix": {
+        "en": "Fossil gas 39% · Fossil brown coal / lignite 24%",
+        "fr": "Fossil gas 39% · Fossil brown coal / lignite 24%"
+      },
+      "sampledAt": "2026-12-05T19:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "hetzner",
+        "ionos",
+        "open-telekom-cloud",
+        "stackit",
+        "genesis-cloud",
+        "taiga-cloud",
+        "ovhcloud",
+        "exoscale",
+        "upcloud"
+      ]
+    },
+    {
+      "zoneId": "PL",
+      "country": {
+        "en": "Poland",
+        "fr": "Pologne"
+      },
+      "flag": "🇵🇱",
+      "hubs": [
+        "Warsaw",
+        "Poznań"
+      ],
+      "typicalDatacenterPue": 1.25,
+      "industrialPpaRefEurPerMwh": 118,
+      "dayAheadSpotEurPerMwh": null,
+      "liveCarbonGPerKwh": 723,
+      "effectiveDatacenterCarbonGPerItKwh": 904,
+      "liveLowCarbonPct": 9.5,
+      "liveRenewablePct": 9.5,
+      "dominantMix": {
+        "en": "Fossil hard coal 47% · Fossil brown coal / lignite 22%",
+        "fr": "Fossil hard coal 47% · Fossil brown coal / lignite 22%"
+      },
+      "sampledAt": "2026-12-05T17:45:00.000Z",
+      "sourceLabel": "Fraunhofer ISE Energy-Charts / ENTSO-E (CC BY 4.0)",
+      "providers": [
+        "cloudferro",
+        "scaleway",
+        "ovhcloud",
+        "upcloud"
+      ]
+    }
+  ]
+}

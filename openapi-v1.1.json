@@ -1,0 +1,158 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "EuroCompute Index Open API",
+    "version": "1.1.0",
+    "summary": "Independent European AI Infrastructure, Sovereign Inference, Grid Carbon & GPU Cloud Benchmark API.",
+    "description": "Zero-auth, CORS-enabled (`*`) Open Data API licensed under CC BY 4.0. Covers 31 European GPU cloud providers, live Scaleway/OVHcloud GPU stock, 8 sovereign European LLM inference gateways (€/1M tokens + live RTT/TTFT), 14 European electricity & CSRD carbon zones, legal CLOUD Act/DORA/HDS compliance, EuroHPC startup compute grants, and an 8-model frontier AI forecast consensus.",
+    "contact": {
+      "name": "EuroCompute Index Editorial",
+      "url": "https://eurocomputeindex.com/api/",
+      "email": "editorial@eurocomputeindex.com"
+    },
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://eurocomputeindex.com",
+      "description": "Production CDN Edge (Cloudflare Workers Static Assets)"
+    }
+  ],
+  "paths": {
+    "/api/v1/index.json": {
+      "get": {
+        "operationId": "getApiDirectory",
+        "summary": "List all EuroCompute Index API v1 endpoints, MCP server URL, and price index summary.",
+        "responses": {
+          "200": {
+            "description": "API directory and metadata."
+          }
+        }
+      }
+    },
+    "/api/v1/providers.json": {
+      "get": {
+        "operationId": "listEuropeanGpuProviders",
+        "summary": "Get all 31 ranked European GPU cloud providers, 9 weighted sub-scores, EUR pricing, setup fees, and certifications.",
+        "responses": {
+          "200": {
+            "description": "Full ranked provider dataset."
+          }
+        }
+      }
+    },
+    "/api/v1/pricing.json": {
+      "get": {
+        "operationId": "getEuropeanGpuPricing",
+        "summary": "Get flat EUR/hr ex-VAT GPU offers (L40S, RTX PRO 6000, H100, H200, B200) and live European market medians.",
+        "responses": {
+          "200": {
+            "description": "Flat EUR GPU pricing matrix and medians."
+          }
+        }
+      }
+    },
+    "/api/v1/price-history.json": {
+      "get": {
+        "operationId": "getGpuPriceHistory",
+        "summary": "Get historical European GPU hourly price median snapshots (EUR/hr ex-VAT).",
+        "responses": {
+          "200": {
+            "description": "Time-series GPU price history."
+          }
+        }
+      }
+    },
+    "/api/v1/availability.json": {
+      "get": {
+        "operationId": "getLiveGpuAvailability",
+        "summary": "Get live European GPU stock & zone availability (in_stock, low_stock, out_of_stock) across Scaleway, OVHcloud, and audited European neoclouds.",
+        "responses": {
+          "200": {
+            "description": "Real-time and audited GPU SKU availability."
+          }
+        }
+      }
+    },
+    "/api/v1/inference.json": {
+      "get": {
+        "operationId": "getSovereignInferenceApis",
+        "summary": "Get 8 European Sovereign LLM Inference APIs (€/1M input & output tokens, live gateway RTT, SSE tok/s, Zero Data Retention, CLOUD Act immunity) plus LLM VRAM sizer presets.",
+        "responses": {
+          "200": {
+            "description": "Sovereign inference gateways, models, and sizer presets."
+          }
+        }
+      }
+    },
+    "/api/v1/grid-energy.json": {
+      "get": {
+        "operationId": "getEuropeanGridCarbonTelemetry",
+        "summary": "Get live generation carbon intensity (gCO2eq/kWh), low-carbon %, PUE-adjusted datacenter intensity, industrial PPA EUR/MWh, and GPU TDP profiles across 14 European grid zones for CSRD/EED reporting.",
+        "responses": {
+          "200": {
+            "description": "European power & CSRD carbon telemetry."
+          }
+        }
+      }
+    },
+    "/api/v1/compliance.json": {
+      "get": {
+        "operationId": "getSovereignComplianceMatrix",
+        "summary": "Get DPO/CISO legal sovereignty matrix across 31 providers (US CLOUD Act immunity, SecNumCloud, BSI C5, HDS, FINMA, ACN, DORA, NIS2).",
+        "responses": {
+          "200": {
+            "description": "Provider legal and regulatory compliance matrix."
+          }
+        }
+      }
+    },
+    "/api/v1/grants.json": {
+      "get": {
+        "operationId": "getPublicComputeGrants",
+        "summary": "Get free & EU-subsidized GPU compute allocation programs for startups, SMEs, and R&D labs (EuroHPC AI Factories, JUPITER, LUMI, Leonardo, MareNostrum 5, GENCI Jean Zay, CSCS Alps).",
+        "responses": {
+          "200": {
+            "description": "European free public GPU compute grants."
+          }
+        }
+      }
+    },
+    "/api/v1/capacity.json": {
+      "get": {
+        "operationId": "getEuropeanCapacityProjections",
+        "summary": "Get 2026–2030 European AI datacenter GW trajectory, regional MW breakdown, and tracked campus buildout projects.",
+        "responses": {
+          "200": {
+            "description": "European AI capacity pipeline."
+          }
+        }
+      }
+    },
+    "/api/v1/forecasts.json": {
+      "get": {
+        "operationId": "getFrontierAiForecastConsensus",
+        "summary": "Get the weekly 8-model high-reasoning Frontier AI Forecast Consensus on 2027–2028 European GPU medians and 2030 live GW load.",
+        "responses": {
+          "200": {
+            "description": "8-model AI consensus forecast."
+          }
+        }
+      }
+    },
+    "/api/v1/pulse.json": {
+      "get": {
+        "operationId": "getEuropeanComputePulse",
+        "summary": "Get verified chronological European AI infrastructure news, price drops, and policy milestones.",
+        "responses": {
+          "200": {
+            "description": "Verified European AI compute changelog."
+          }
+        }
+      }
+    }
+  }
+}

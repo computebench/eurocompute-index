@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "name": "EuroCompute Index — Frontier AI Forecast Consensus Panel",
+    "status": "live",
+    "promptVersion": "v2-high-reasoning",
+    "polledAt": "2026-12-05T14:31:57.711Z",
+    "datasetDate": "2026-12-05",
+    "currency": "EUR",
+    "vatExcluded": true,
+    "license": "CC-BY-4.0",
+    "attribution": "https://eurocomputeindex.com/projections/#ai-consensus"
+  },
+  "baselineContext": {
+    "providerCount": 31,
+    "h100MedianNowEur": 3.2,
+    "b200MedianNowEur": 7.85,
+    "euLiveGw2026": 1.4
+  },
+  "panelModels": [
+    {
+      "id": "claude",
+      "openRouterId": "anthropic/claude-fable-5.2",
+      "provider": "Anthropic",
+      "displayName": "Claude Fable 5.2",
+      "origin": "US"
+    },
+    {
+      "id": "gpt",
+      "openRouterId": "openai/gpt-6.2-astra-pro",
+      "provider": "OpenAI",
+      "displayName": "GPT-6.2 Astra Pro",
+      "origin": "US"
+    },
+    {
+      "id": "gemini",
+      "openRouterId": "google/gemini-4-carbon",
+      "provider": "Google",
+      "displayName": "Gemini 4 Carbon",
+      "origin": "US"
+    },
+    {
+      "id": "grok",
+      "openRouterId": "x-ai/grok-4.7",
+      "provider": "xAI",
+      "displayName": "Grok 4.7",
+      "origin": "US"
+    },
+    {
+      "id": "mistral",
+      "openRouterId": "mistralai/mistral-large-4-0",
+      "provider": "Mistral AI",
+      "displayName": "Mistral Large 4",
+      "origin": "EU (FR)"
+    },
+    {
+      "id": "deepseek",
+      "openRouterId": "deepseek/deepseek-v4-pro-0813",
+      "provider": "DeepSeek",
+      "displayName": "DeepSeek V4 Pro",
+      "origin": "CN"
+    },
+    {
+      "id": "qwen",
+      "openRouterId": "qwen/qwen4-max",
+      "provider": "Alibaba Qwen",
+      "displayName": "Qwen4 Max",
+      "origin": "CN"
+    },
+    {
+      "id": "kimi",
+      "openRouterId": "moonshotai/kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "displayName": "Kimi K3.1 Pro",
+      "origin": "CN"
+    }
+  ],
+  "consensusMedian": {
+    "h100Median2027Eur": 2.23,
+    "h100Median2028Eur": 1.73,
+    "b200Median2027Eur": 5.63,
+    "b200Median2028Eur": 4.2,
+    "euLiveGw2030": 4.85
+  },
+  "models": [
+    {
+      "modelId": "anthropic/claude-fable-5.2",
+      "provider": "Anthropic",
+      "displayName": "Claude Fable 5.2",
+      "accentColor": "#b45309",
+      "origin": "US",
+      "h100Median2027Eur": 2.45,
+      "h100Median2028Eur": 1.9,
+      "b200Median2027Eur": 5.6,
+      "b200Median2028Eur": 4.1,
+      "euLiveGw2030": 4.6,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Vera Rubin volume shipments and maturing Blackwell fleets should push H100 and B200 on-demand prices down roughly 20-30% per year, with sovereign-compliance premiums (SecNumCloud, BSI C5) slowing the decline, while multi-year grid interconnection queues in FLAP-D markets cap live European AI load at about 4.6 GW by 2030 despite Nordic and French nuclear-backed expansion and AI Gigafactory funding.",
+        "fr": "Les livraisons en volume de Vera Rubin et la maturité des parcs Blackwell devraient faire baisser les prix à la demande des H100 et B200 d'environ 20 à 30 % par an, les primes de conformité souveraine (SecNumCloud, BSI C5) freinant cette baisse, tandis que les délais de raccordement au réseau de plusieurs années sur les marchés FLAP-D plafonnent la charge IA européenne en service à environ 4,6 GW en 2030, malgré l'expansion adossée à l'énergie nordique et au nucléaire français et le financement des AI Gigafactories."
+      },
+      "reasoningTokens": 193,
+      "latencyMs": 3067
+    },
+    {
+      "modelId": "openai/gpt-6.2-astra-pro",
+      "provider": "OpenAI",
+      "displayName": "GPT-6.2 Astra Pro",
+      "accentColor": "#0f766e",
+      "origin": "US",
+      "h100Median2027Eur": 2.45,
+      "h100Median2028Eur": 1.85,
+      "b200Median2027Eur": 5.9,
+      "b200Median2028Eur": 4.25,
+      "euLiveGw2030": 4.6,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Competition from Rubin lowers H100 and B200 rental rates, but sovereign demand cushions the decline and grid connection delays constrain expansion even where Nordic power or French nuclear generation is cost-competitive.",
+        "fr": "La concurrence de Rubin fait baisser les tarifs de location des H100 et B200, mais la demande de cloud souverain amortit la baisse et les délais de raccordement freinent l’expansion, même là où l’électricité nordique ou le nucléaire français est compétitif."
+      },
+      "reasoningTokens": 659,
+      "latencyMs": 3054
+    },
+    {
+      "modelId": "google/gemini-4-carbon",
+      "provider": "Google",
+      "displayName": "Gemini 4 Carbon",
+      "accentColor": "#0a32a8",
+      "origin": "US",
+      "h100Median2027Eur": 2.25,
+      "h100Median2028Eur": 1.65,
+      "b200Median2027Eur": 5.65,
+      "b200Median2028Eur": 4.25,
+      "euLiveGw2030": 5.4,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Vera Rubin volume deployment and CapEx amortization will compress H100 and B200 on-demand medians through 2028—above a floor sustained by European power OpEx and SecNumCloud/BSI C5 compliance premiums—while multi-year TSO grid interconnection queues cap live 2030 capacity at 5.4 GW despite Nordic, French nuclear, and EuroHPC Gigafactory buildouts.",
+        "fr": "Le déploiement de Vera Rubin et l'amortissement du CapEx comprimeront les tarifs médians à la demande des H100 et B200 jusqu'en 2028 — au-dessus d'un plancher lié aux coûts électriques et aux exigences SecNumCloud/BSI C5 — tandis que les files d'attente de raccordement réseau limiteront la capacité IA active à 5,4 GW fin 2030 malgré l'essor nordique, nucléaire français et des Gigafactories EuroHPC."
+      },
+      "reasoningTokens": 7090,
+      "latencyMs": 5776
+    },
+    {
+      "modelId": "x-ai/grok-4.7",
+      "provider": "xAI",
+      "displayName": "Grok 4.7",
+      "accentColor": "#0b1220",
+      "origin": "US",
+      "h100Median2027Eur": 1.9,
+      "h100Median2028Eur": 1.25,
+      "b200Median2027Eur": 5.35,
+      "b200Median2028Eur": 3.7,
+      "euLiveGw2030": 4.7,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "European H100 and B200 on-demand medians should fall along a moderated depreciation curve as Rubin-class supply arrives, but sovereign-compliance premia and slow grid interconnections will keep prices above unconstrained global spot and cap live AI IT load near 4.7 GW by 2030.",
+        "fr": "Les loyers médians européens des H100 et B200 devraient reculer avec l'arrivée de Rubin, mais les primes de souveraineté et les délais de raccordement électrique maintiendront des prix au-dessus du spot mondial et plafonneront la charge IT IA vers 4,7 GW fin 2030."
+      },
+      "reasoningTokens": 2875,
+      "latencyMs": 3047
+    },
+    {
+      "modelId": "mistralai/mistral-large-4-0",
+      "provider": "Mistral AI",
+      "displayName": "Mistral Large 4",
+      "accentColor": "#c2410c",
+      "origin": "EU (FR)",
+      "h100Median2027Eur": 2.75,
+      "h100Median2028Eur": 2.2,
+      "b200Median2027Eur": 6.8,
+      "b200Median2028Eur": 5.6,
+      "euLiveGw2030": 3.8,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Hopper H100 on-demand pricing fades as Blackwell and Vera Rubin supply ramps and European grid interconnection queues cap new capacity, leaving B200 elevated but trending down while total live European AI IT load reaches roughly 3.8 GW by end-2030.",
+        "fr": "Le prix du H100 s'érode avec l'arrivée des Blackwell et Vera Rubin tandis que les files d'attente de raccordement au réseau européen freinent les nouveaux déploiements, la charge IA active européenne atteignant environ 3,8 GW d'ici fin 2030."
+      },
+      "reasoningTokens": 1526,
+      "latencyMs": 3052
+    },
+    {
+      "modelId": "deepseek/deepseek-v4-pro-0813",
+      "provider": "DeepSeek",
+      "displayName": "DeepSeek V4 Pro",
+      "accentColor": "#2563eb",
+      "origin": "CN",
+      "h100Median2027Eur": 2.2,
+      "h100Median2028Eur": 1.8,
+      "b200Median2027Eur": 5.4,
+      "b200Median2028Eur": 4.3,
+      "euLiveGw2030": 5,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Blackwell/Rubin supply expansion and depreciation push H100/B200 on-demand prices down, while EU power and sovereignty premiums keep floors; 2030 load reaches about 5 GW but is capped by grid interconnection timelines.",
+        "fr": "L'expansion de l'offre Blackwell/Rubin et la dépréciation font baisser les prix H100/B200, tandis que les surcoûts énergétiques et de souveraineté européens maintiennent un plancher; la charge 2030 atteint environ 5 GW mais reste limitée par les délais d'interconnexion réseau."
+      },
+      "reasoningTokens": 2191,
+      "latencyMs": 3056
+    },
+    {
+      "modelId": "qwen/qwen4-max",
+      "provider": "Alibaba Qwen",
+      "displayName": "Qwen4 Max",
+      "accentColor": "#6d28d9",
+      "origin": "CN",
+      "h100Median2027Eur": 2.15,
+      "h100Median2028Eur": 1.5,
+      "b200Median2027Eur": 5.6,
+      "b200Median2028Eur": 3.85,
+      "euLiveGw2030": 5.8,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Hopper and Blackwell on-demand rates deflate roughly 30-35% annually as Vera Rubin shipments and amortised neocloud fleets flood the market, but European prices retain a 20-40% premium over US hyperscaler spot because SecNumCloud/BSI C5/AI Act sovereign demand is price-inelastic while 3-7 year grid interconnection queues, permitting and fragmented national offtake cap delivered capacity at roughly 5.8 GW by 2030 despite cheap Nordic hydro and French nuclear power.",
+        "fr": "Les tarifs Hopper et Blackwell baissent d'environ 30 à 35 % par an sous l'effet des livraisons Vera Rubin et de l'amortissement des flottes neocloud, mais l'Europe conserve une prime de 20 à 40 % car la demande souveraine (SecNumCloud, BSI C5, AI Act) est peu élastique au prix, tandis que les files d'attente de raccordement de 3 à 7 ans, les permis et la fragmentation nationale limitent la capacité réellement livrée à environ 5,8 GW fin 2030 malgré l'hydroélectricité nordique et le nucléaire français bon marché."
+      },
+      "reasoningTokens": 512,
+      "latencyMs": 3050
+    },
+    {
+      "modelId": "moonshotai/kimi-k3.1-pro",
+      "provider": "Moonshot AI",
+      "displayName": "Kimi K3.1 Pro",
+      "accentColor": "#be185d",
+      "origin": "CN",
+      "h100Median2027Eur": 2.15,
+      "h100Median2028Eur": 1.45,
+      "b200Median2027Eur": 5.9,
+      "b200Median2028Eur": 4.15,
+      "euLiveGw2030": 6.8,
+      "topBottleneck": "grid-power",
+      "rationale": {
+        "en": "Expanding Blackwell/Rubin supply and accelerated H100/B200 depreciation should cut rental rates despite resilient sovereign demand and low-cost Nordic/nuclear power, while multi-year grid-connection queues cap live European AI IT load near 6.8 GW by 2030.",
+        "fr": "L’offre croissante de Blackwell/Rubin et la dépréciation accélérée des H100/B200 feront baisser les tarifs malgré une demande souveraine soutenue et une électricité nordique/nucléaire compétitive, tandis que les délais de raccordement limiteront la charge IA européenne active à environ 6,8 GW en 2030."
+      },
+      "reasoningTokens": 1087,
+      "latencyMs": 3057
+    }
+  ]
+}

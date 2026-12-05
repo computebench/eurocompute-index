@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "name": "EuroCompute Index — European Free & Subsidized Public AI Compute Radar (EuroHPC & National HPC)",
+    "license": "CC-BY-4.0",
+    "attribution": "https://eurocomputeindex.com/grants/",
+    "updatedAt": "2026-12-05",
+    "totalPrograms": 7,
+    "coverage": "EuroHPC JU AI Factories + National European Exascale/Pre-Exascale Portals"
+  },
+  "programs": [
+    {
+      "id": "eurohpc-ai-playground",
+      "programName": "EuroHPC AI Factories — Playground Access",
+      "operator": "EuroHPC Joint Undertaking",
+      "countryOrScope": "EU / EEA Participating States",
+      "flag": "🇪🇺",
+      "supercomputers": [
+        "LUMI (FI)",
+        "Leonardo (IT)",
+        "MareNostrum 5 (ES)",
+        "MeluXina (LU)",
+        "Vega (SI)"
+      ],
+      "gpuHardware": "NVIDIA H100, A100 & AMD Instinct MI250X",
+      "maxGpuHours": "Up to 5,000 GPU-hours (3 months)",
+      "costToStartup": "€0 (100% EU-subsidized)",
+      "cutoffSchedule": {
+        "en": "Continuously open (rolling evaluation)",
+        "fr": "Ouvert en continu (instruction au fil de l’eau)"
+      },
+      "turnaroundTime": {
+        "en": "2 to 5 business days (lightweight technical check)",
+        "fr": "2 à 5 jours ouvrés (validation technique rapide)"
+      },
+      "eligibleEntities": {
+        "en": "European AI startups, SMEs, and academic teams onboarding onto HPC clusters.",
+        "fr": "Startups IA, PME européennes et équipes R&D souhaitant tester l’environnement EuroHPC."
+      },
+      "openRAndDRequirement": {
+        "en": "Ethical AI compliance; light summary report at completion.",
+        "fr": "Conformité IA éthique ; court rapport de synthèse en fin d’allocation."
+      },
+      "portalUrl": "https://access.eurohpc-ju.europa.eu/",
+      "status": "rolling-open"
+    },
+    {
+      "id": "eurohpc-ai-fast-lane",
+      "programName": "EuroHPC AI Factories — Fast Lane for Startups & SMEs",
+      "operator": "EuroHPC Joint Undertaking",
+      "countryOrScope": "EU / EEA Participating States",
+      "flag": "🇪🇺",
+      "supercomputers": [
+        "JUPITER (DE)",
+        "MareNostrum 5 ACC (ES)",
+        "Leonardo Booster (IT)",
+        "LUMI (FI)",
+        "MeluXina (LU)"
+      ],
+      "gpuHardware": "NVIDIA GH200 Grace Hopper, H100 SXM & AMD MI250X",
+      "maxGpuHours": "Up to 50,000 GPU-hours (1–3 months)",
+      "costToStartup": "€0 (100% EU-subsidized, ~€110k–€160k commercial value)",
+      "cutoffSchedule": {
+        "en": "Continuously open (rolling weekly review)",
+        "fr": "Ouvert en continu (évaluation rapide au fil de l’eau)"
+      },
+      "turnaroundTime": {
+        "en": "~1 to 2 weeks from submission to cluster credentials",
+        "fr": "~1 à 2 semaines entre le dépôt et l’accès SSH au cluster"
+      },
+      "eligibleEntities": {
+        "en": "Startups and SMEs headquartered in EU/EuroHPC states training or fine-tuning AI models.",
+        "fr": "Startups et PME établies dans un État membre EuroHPC entraînant ou fine-tunant des modèles IA."
+      },
+      "openRAndDRequirement": {
+        "en": "Commercial innovation R&D permitted under AI for Industrial Innovation track.",
+        "fr": "R&D d’innovation industrielle et commerciale autorisée (volet AI for Industrial Innovation)."
+      },
+      "portalUrl": "https://access.eurohpc-ju.europa.eu/",
+      "status": "rolling-open"
+    },
+    {
+      "id": "eurohpc-ai-large-scale",
+      "programName": "EuroHPC AI for Industrial Innovation — Large Scale",
+      "operator": "EuroHPC Joint Undertaking",
+      "countryOrScope": "EU / EEA Participating States",
+      "flag": "🇪🇺",
+      "supercomputers": [
+        "JUPITER (DE)",
+        "LUMI (FI)",
+        "Leonardo (IT)",
+        "MareNostrum 5 (ES)"
+      ],
+      "gpuHardware": "NVIDIA GH200 (24,000 GPUs on JUPITER), H100 SXM, A100, MI250X",
+      "maxGpuHours": "50,000 to 500,000+ GPU-hours (3, 6, or 12 months)",
+      "costToStartup": "€0 (100% EU-subsidized, up to €1.5M+ commercial value)",
+      "cutoffSchedule": {
+        "en": "Continuous call with 2 cut-off dates per month",
+        "fr": "Appel permanent avec 2 dates de relève par mois"
+      },
+      "turnaroundTime": {
+        "en": "3 to 5 weeks (peer + technical scalability review)",
+        "fr": "3 à 5 semaines (revue technique de passage à l’échelle)"
+      },
+      "eligibleEntities": {
+        "en": "High-impact European AI startups, scale-ups, and consortia pretraining foundation or multimodal models.",
+        "fr": "Startups IA, scale-ups et consortiums européens pré-entraînant des modèles de fondation ou multimodaux."
+      },
+      "openRAndDRequirement": {
+        "en": "Requires scaling benchmark proof (from Playground/Fast Lane) and EU AI Act alignment.",
+        "fr": "Nécessite une preuve de scalabilité multi-nœuds et le respect des principes de l’EU AI Act."
+      },
+      "portalUrl": "https://access.eurohpc-ju.europa.eu/",
+      "status": "bimonthly-cutoffs"
+    },
+    {
+      "id": "genci-jean-zay-dynamic-ai",
+      "programName": "GENCI / IDRIS — Accès Dynamique IA (Jean Zay)",
+      "operator": "GENCI & CNRS IDRIS",
+      "countryOrScope": "France & European Partners",
+      "flag": "🇫🇷",
+      "supercomputers": [
+        "Jean Zay 4 (Plateau de Saclay / IDRIS)"
+      ],
+      "gpuHardware": "NVIDIA H100 SXM5 (80GB) & A100 (80GB)",
+      "maxGpuHours": "10,000 to 100,000+ H100/A100 GPU-hours",
+      "costToStartup": "€0 for open R&D (dissemination of results)",
+      "cutoffSchedule": {
+        "en": "Rolling \"Accès Dynamique IA\" (anytime) + twice-yearly Regular Calls",
+        "fr": "Accès Dynamique IA ouvert toute l’année + 2 appels réguliers par an"
+      },
+      "turnaroundTime": {
+        "en": "~10 to 15 days on Dynamic AI track",
+        "fr": "~10 à 15 jours via la procédure d’Accès Dynamique IA"
+      },
+      "eligibleEntities": {
+        "en": "French & EU startups, SMEs, and academic labs committing to publish scientific/technical findings.",
+        "fr": "Startups, PME et laboratoires s’engageant à publier les résultats de recherche ouverte."
+      },
+      "openRAndDRequirement": {
+        "en": "Open-science publication requirement (models, papers, or technical reports).",
+        "fr": "Obligation de recherche ouverte (publication scientifique, rapport ou poids open-source)."
+      },
+      "portalUrl": "https://www.edari.fr/",
+      "status": "rolling-open"
+    },
+    {
+      "id": "jupiter-hammerhai-germany",
+      "programName": "JUPITER Exascale & HammerHAI AI Factory",
+      "operator": "Jülich Supercomputing Centre (JSC) / HLRS / Gauss Centre",
+      "countryOrScope": "Germany & EU",
+      "flag": "🇩🇪",
+      "supercomputers": [
+        "JUPITER Booster (Jülich, 1 ExaFLOP FP64 / >40 ExaFLOPS AI)"
+      ],
+      "gpuHardware": "24,000× NVIDIA GH200 Grace Hopper Superchips",
+      "maxGpuHours": "Tiered from 10,000 to >250,000 GH200 hours",
+      "costToStartup": "€0 via HammerHAI AI Factory & GCS calls",
+      "cutoffSchedule": {
+        "en": "Rolling AI Factory onboarding + Semi-annual GCS Large-Scale calls",
+        "fr": "Accompagnement AI Factory continu + appels GCS semestriels grands défis"
+      },
+      "turnaroundTime": {
+        "en": "2 to 6 weeks depending on allocation tier",
+        "fr": "2 à 6 semaines selon le palier d’heures GH200 demandé"
+      },
+      "eligibleEntities": {
+        "en": "German and European AI startups, industrial R&D teams, and research institutions.",
+        "fr": "Startups IA allemandes et européennes, équipes R&D industrielles et instituts."
+      },
+      "openRAndDRequirement": {
+        "en": "Includes hands-on MLOps/PyTorch distributed scaling support via HammerHAI.",
+        "fr": "Inclut un support d’ingénierie distribuée MLOps/PyTorch via l’AI Factory HammerHAI."
+      },
+      "portalUrl": "https://www.fz-juelich.de/en/ias/jsc/systems/supercomputers/jupiter",
+      "status": "rolling-open"
+    },
+    {
+      "id": "lumi-ai-factory-nordics",
+      "programName": "LUMI AI Factory — Startup & SME Compute Boost",
+      "operator": "CSC – IT Center for Science & LUMI Consortium",
+      "countryOrScope": "Finland, Nordics & EU",
+      "flag": "🇫🇮",
+      "supercomputers": [
+        "LUMI-G (Kajaani, 100% hydro + district heat reuse)"
+      ],
+      "gpuHardware": "11,912× AMD Instinct MI250X GPUs (ROCm PyTorch/vLLM)",
+      "maxGpuHours": "Up to 100,000+ GPU-hours + AI Factory engineering support",
+      "costToStartup": "€0 via EuroHPC AI Factory / up to 100% De Minimis state-aid grant",
+      "cutoffSchedule": {
+        "en": "Rolling SME onboarding via LUMI AI Factory service desk",
+        "fr": "Entrée continue pour PME/startups via le guichet LUMI AI Factory"
+      },
+      "turnaroundTime": {
+        "en": "1 to 3 weeks",
+        "fr": "1 à 3 semaines"
+      },
+      "eligibleEntities": {
+        "en": "EU & LUMI consortium startups/SMEs (FI, SE, NO, DK, PL, CZ, EE, BE, CH, IS).",
+        "fr": "Startups et PME de l’UE et des pays membres du consortium LUMI."
+      },
+      "openRAndDRequirement": {
+        "en": "Zero-cost industrial R&D track available under EuroHPC AI Factory mandate.",
+        "fr": "Volet R&D industrielle privée sans obligation d’open-source intégrale sous mandat AI Factory."
+      },
+      "portalUrl": "https://www.lumi-supercomputer.eu/",
+      "status": "rolling-open"
+    },
+    {
+      "id": "cscs-alps-swiss-ai",
+      "programName": "CSCS Alps — Swiss AI Initiative & User Lab Access",
+      "operator": "Swiss National Supercomputing Centre (ETH Zurich / EPFL)",
+      "countryOrScope": "Switzerland & Collaborative Partners",
+      "flag": "🇨🇭",
+      "supercomputers": [
+        "Alps (Lugano, 100% Swiss Hydro)"
+      ],
+      "gpuHardware": "10,752× NVIDIA GH200 Grace Hopper Superchips",
+      "maxGpuHours": "Preparatory (up to 5,000 node-hrs) & Production allocations",
+      "costToStartup": "CHF 0 (Preparatory / Academic-Startup R&D collaborations)",
+      "cutoffSchedule": {
+        "en": "Preparatory access rolling; Production calls twice yearly (April & October)",
+        "fr": "Accès préparatoire continu ; appels Production deux fois par an (avril & octobre)"
+      },
+      "turnaroundTime": {
+        "en": "1–2 weeks (Preparatory) · 6–8 weeks (Production)",
+        "fr": "1–2 semaines (Préparatoire) · 6–8 semaines (Production)"
+      },
+      "eligibleEntities": {
+        "en": "Swiss-affiliated research projects, ETH/EPFL spin-offs, and collaborative AI initiatives.",
+        "fr": "Projets affiliés en Suisse, spin-offs ETH/EPFL et collaborations R&D IA."
+      },
+      "openRAndDRequirement": {
+        "en": "Peer-reviewed scientific/open-model merit.",
+        "fr": "Évaluation par les pairs sur critères d’excellence scientifique et modèles ouverts."
+      },
+      "portalUrl": "https://www.cscs.ch/computers/alps",
+      "status": "periodic-calls"
+    }
+  ]
+}
