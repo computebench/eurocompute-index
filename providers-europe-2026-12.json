@@ -7,22 +7,22 @@
   "license": "CC-BY-4.0",
   "mediansEurPerHr": {
     "L40S": {
-      "onDemandMedian": 1.4,
+      "onDemandMedian": 1.39,
       "reservedMedian": 1.05,
-      "onDemandCount": 17,
-      "reservedCount": 19
+      "onDemandCount": 18,
+      "reservedCount": 20
     },
     "RTX PRO 6000": {
-      "onDemandMedian": 1.79,
-      "reservedMedian": 1.53,
-      "onDemandCount": 2,
-      "reservedCount": 2
+      "onDemandMedian": 1.65,
+      "reservedMedian": 1.37,
+      "onDemandCount": 3,
+      "reservedCount": 3
     },
     "H100": {
-      "onDemandMedian": 3.25,
-      "reservedMedian": 2.63,
-      "onDemandCount": 16,
-      "reservedCount": 26
+      "onDemandMedian": 3.2,
+      "reservedMedian": 2.6,
+      "onDemandCount": 17,
+      "reservedCount": 27
     },
     "H200": {
       "onDemandMedian": 4.85,
@@ -31,15 +31,48 @@
       "reservedCount": 15
     },
     "B200": {
-      "onDemandMedian": 7.95,
+      "onDemandMedian": 7.85,
       "reservedMedian": 5.5,
-      "onDemandCount": 2,
-      "reservedCount": 9
+      "onDemandCount": 3,
+      "reservedCount": 10
     }
   },
   "providers": [
     {
       "rank": 1,
+      "slug": "upcloud",
+      "name": "UpCloud",
+      "hqCountry": "Finland",
+      "category": "sovereign-cloud",
+      "overallScore": 88,
+      "capacityScore": 7.4,
+      "nvidiaGenScore": 9.4,
+      "sovereigntyScore": 9.2,
+      "locationScore": 8.8,
+      "pricingScore": 9.7,
+      "slaScore": 9.3,
+      "certificationsScore": 7.7,
+      "energyScore": 9.5,
+      "pipelineScore": 8.2,
+      "billingModel": "hourly-cloud",
+      "setupFeeEur": 0,
+      "h100OnDemandEurHr": 2.17,
+      "h100ReservedEurHr": 1.79,
+      "h200OnDemandEurHr": null,
+      "h200ReservedEurHr": null,
+      "b200OnDemandEurHr": 5.26,
+      "b200ReservedEurHr": 3.68,
+      "rtxPro6000OnDemandEurHr": 1.65,
+      "rtxPro6000ReservedEurHr": 0.87,
+      "l40sOnDemandEurHr": 1.11,
+      "certifications": "ISO/IEC 27001:2022 (Kiwa); CISPE Code of Conduct; PiTuKri (audited); GDPR DPA",
+      "regions": "Helsinki (FI — GPU); Piteå (SE — GPU); Stockholm (SE); Frankfurt (DE); Amsterdam (NL); Madrid (ES); Warsaw (PL); London (UK)",
+      "lastVerified": "2026-12-05",
+      "dossierUrl": "https://eurocomputeindex.com/providers/upcloud/",
+      "website": "https://upcloud.com"
+    },
+    {
+      "rank": 2,
       "slug": "ovhcloud",
       "name": "OVHcloud",
       "hqCountry": "France",
@@ -72,7 +105,7 @@
       "website": "https://www.ovhcloud.com"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "slug": "scaleway",
       "name": "Scaleway",
       "hqCountry": "France",
@@ -105,7 +138,7 @@
       "website": "https://www.scaleway.com"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "slug": "nebius",
       "name": "Nebius",
       "hqCountry": "Netherlands",
@@ -138,7 +171,7 @@
       "website": "https://nebius.com"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "slug": "open-telekom-cloud",
       "name": "Open Telekom Cloud (Deutsche Telekom)",
       "hqCountry": "Germany",
@@ -171,7 +204,7 @@
       "website": "https://www.open-telekom-cloud.com"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "slug": "mistral-compute",
       "name": "Mistral Compute",
       "hqCountry": "France",
@@ -204,7 +237,7 @@
       "website": "https://mistral.ai"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "slug": "fluidstack",
       "name": "Fluidstack",
       "hqCountry": "United Kingdom",
@@ -237,7 +270,7 @@
       "website": "https://www.fluidstack.io"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "slug": "nscale",
       "name": "Nscale",
       "hqCountry": "United Kingdom",
@@ -270,7 +303,7 @@
       "website": "https://www.nscale.com"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "slug": "aruba-cloud",
       "name": "Aruba Cloud",
       "hqCountry": "Italy",
@@ -303,7 +336,7 @@
       "website": "https://www.arubacloud.com"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "slug": "verda",
       "name": "Verda (ex-DataCrunch)",
       "hqCountry": "Finland",
@@ -336,7 +369,7 @@
       "website": "https://datacrunch.io"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "slug": "swisscom",
       "name": "Swisscom (Swiss AI Platform)",
       "hqCountry": "Switzerland",
@@ -369,7 +402,7 @@
       "website": "https://www.swisscom.ch"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "slug": "gcore",
       "name": "Gcore",
       "hqCountry": "Luxembourg",
@@ -402,7 +435,7 @@
       "website": "https://gcore.com"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "taiga-cloud",
       "name": "Taiga Cloud (Northern Data)",
       "hqCountry": "Germany",
@@ -435,7 +468,7 @@
       "website": "https://www.taigacloud.com"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "slug": "hyperstack",
       "name": "Hyperstack (NexGen Cloud)",
       "hqCountry": "United Kingdom",
@@ -468,7 +501,7 @@
       "website": "https://www.hyperstack.cloud"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "slug": "evroc",
       "name": "Evroc",
       "hqCountry": "Sweden",
@@ -501,7 +534,7 @@
       "website": "https://www.evroc.com"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "slug": "stackit",
       "name": "STACKIT (Schwarz Group)",
       "hqCountry": "Germany",
@@ -534,7 +567,7 @@
       "website": "https://www.stackit.de"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "slug": "ionos",
       "name": "IONOS Cloud",
       "hqCountry": "Germany",
@@ -567,7 +600,7 @@
       "website": "https://cloud.ionos.com"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "slug": "seeweb",
       "name": "Seeweb",
       "hqCountry": "Italy",
@@ -600,7 +633,7 @@
       "website": "https://www.seeweb.it"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "slug": "cudo-compute",
       "name": "Cudo Compute",
       "hqCountry": "United Kingdom",
@@ -633,7 +666,7 @@
       "website": "https://www.cudocompute.com"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "slug": "exoscale",
       "name": "Exoscale",
       "hqCountry": "Switzerland",
@@ -666,7 +699,7 @@
       "website": "https://www.exoscale.com"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "slug": "infomaniak",
       "name": "Infomaniak",
       "hqCountry": "Switzerland",
@@ -699,7 +732,7 @@
       "website": "https://www.infomaniak.com"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "slug": "hetzner",
       "name": "Hetzner",
       "hqCountry": "Germany",
@@ -732,7 +765,7 @@
       "website": "https://www.hetzner.com"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "slug": "outscale",
       "name": "Outscale (Dassault Systèmes)",
       "hqCountry": "France",
@@ -765,7 +798,7 @@
       "website": "https://www.outscale.com"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "slug": "cloudferro",
       "name": "CloudFerro",
       "hqCountry": "Poland",
@@ -798,7 +831,7 @@
       "website": "https://cloudferro.com"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "slug": "leafcloud",
       "name": "Leafcloud",
       "hqCountry": "Netherlands",
@@ -831,7 +864,7 @@
       "website": "https://www.leaf.cloud"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "slug": "ori",
       "name": "Ori",
       "hqCountry": "United Kingdom",
@@ -864,7 +897,7 @@
       "website": "https://www.ori.co"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "slug": "numspot",
       "name": "NumSpot",
       "hqCountry": "France",
@@ -897,7 +930,7 @@
       "website": "https://www.numspot.com"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "slug": "genesis-cloud",
       "name": "Genesis Cloud",
       "hqCountry": "Germany",
@@ -930,7 +963,7 @@
       "website": "https://www.genesiscloud.com"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "slug": "s3ns",
       "name": "S3NS (Thales + Google Cloud)",
       "hqCountry": "France",
@@ -963,7 +996,7 @@
       "website": "https://www.s3ns.io"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "slug": "swi-compute",
       "name": "SWI Compute",
       "hqCountry": "United Kingdom / EU",
@@ -996,7 +1029,7 @@
       "website": "https://www.swi-compute.com"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "slug": "bleu",
       "name": "Bleu (Orange + Capgemini)",
       "hqCountry": "France",
