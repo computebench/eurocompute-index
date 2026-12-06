@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.uscomputeindex/uscompute-index",
+  "title": "USCompute Index",
+  "description": "U.S. GPU cloud MCP: 38 clouds, live USD stock, ERCOT/PJM power, $/MW-yr AI leases & HIPAA/FedRAMP.",
+  "websiteUrl": "https://uscomputeindex.com/api/",
+  "icons": [
+    {
+      "src": "https://uscomputeindex.com/logo-800.png",
+      "mimeType": "image/png",
+      "sizes": ["800x800"]
+    },
+    {
+      "src": "https://uscomputeindex.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://uscomputeindex.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/computebench/eurocompute-index",
+    "source": "github",
+    "subfolder": "uscompute-mcp"
+  },
+  "version": "1.1.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.uscomputeindex.com/mcp"
+    }
+  ]
+}
